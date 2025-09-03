@@ -1,0 +1,1 @@
+<title>Template:GNQ</title><text>{{flag|Equatorial Guinea}}<noinclude> {{flag template documentation|Equatorial Guinea|GNQ|GEQ|EQG}} [[Category:Equatorial Guinea templates]] </noinclude></text>

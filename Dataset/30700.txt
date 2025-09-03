@@ -1,0 +1,1 @@
+<title>Category:Templates generating hCards</title><text>[[Category:Function templates]] [[Category:Templates that generate data]]</text>

@@ -1,0 +1,1 @@
+<title>Template:Bibleserver</title><text>{{#switch: {{{1}}} <!-- | Hld = Hoheslied | Klgl = Klagelieder | Koh = Prediger | Obd = Obadja | Ri = Richter --> | #default = {{{1}}} }}<noinclude> {{documentation}} </noinclude></text>

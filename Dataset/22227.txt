@@ -1,0 +1,1 @@
+<title>Template:NIC</title><text>{{flag|Nicaragua}}<noinclude> {{flag template documentation|Nicaragua|NIC|NCA|NCA}} [[Category:Nicaragua templates]] </noinclude></text>

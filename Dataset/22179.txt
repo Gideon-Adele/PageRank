@@ -1,0 +1,1 @@
+<title>Template:LSO</title><text>{{flag|Lesotho}}<noinclude> {{flag template documentation|Lesotho|LSO|LES|LES}} [[Category:Lesotho templates]] </noinclude></text>

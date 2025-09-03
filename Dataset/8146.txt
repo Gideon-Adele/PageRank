@@ -1,0 +1,1 @@
+<title>Template:Polytonic</title><text>{{lang|grc|{{{1}}}}}<noinclude> {{deprecated template|polytonic|lang|grc{{!}}...|note=This template has been kept because it was widely used in the past and deleting it would make reading old versions of articles annoying (Greek text would not show, but only a red link to this template).}} {{Documentation}} </noinclude></text>

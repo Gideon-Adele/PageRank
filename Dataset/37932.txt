@@ -1,0 +1,1 @@
+<title>Template:Country data Massachusetts</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Massachusetts | flag alias = Flag of Massachusetts.svg | flag alias-naval = Naval Ensign of Massachusetts.svg | size = {{{size|}}} | name = {{{name|}}} | variant = {{{variant|}}} }}</text>

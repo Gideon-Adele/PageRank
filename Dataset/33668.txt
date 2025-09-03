@@ -1,0 +1,1 @@
+<title>Template:BHR</title><text>{{flag|Bahrain}}<noinclude> {{flag template documentation|Bahrain|BHR|<!-- IOC code BRN is also ISO code for Brunei -->|BHR}} [[Category:Bahrain templates]] </noinclude></text>

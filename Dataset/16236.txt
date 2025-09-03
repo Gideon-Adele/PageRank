@@ -1,0 +1,1 @@
+<title>Alarm clock</title><text>#Redirect [[clock]]</text>

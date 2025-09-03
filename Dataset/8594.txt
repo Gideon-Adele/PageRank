@@ -1,0 +1,1 @@
+<title>Wikipedia:Privacy policy</title><text>{{pp-semi|small=yes}} {{policy|WP:PP|WP:PRIVACY}}  See [[:meta:Privacy policy]]</text>

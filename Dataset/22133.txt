@@ -1,0 +1,1 @@
+<title>Template:EST</title><text>{{flag|Estonia}}<noinclude> {{flag template documentation|Estonia|EST|EST|EST}} [[Category:Estonia templates]] </noinclude></text>

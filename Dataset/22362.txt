@@ -1,0 +1,1 @@
+<title>Template:GBR</title><text>{{flag|United Kingdom}}<noinclude> {{flag template documentation|United Kingdom|GBR|GBR|}}  [[Category:United Kingdom templates]] </noinclude></text>

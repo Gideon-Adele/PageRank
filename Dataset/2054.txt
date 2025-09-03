@@ -1,0 +1,1 @@
+<title>Category:Mammals</title><text>These articles are about '''[[mammal]]s''', a class of [[vertebrate]] [[animals]]. == Other websites == {|  |- |{{wikispecies|Mammalia}} |{{commonscat|Mammals}} |} <!-- interwiki -->  [[Category:Tetrapods]]</text>

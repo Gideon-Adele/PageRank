@@ -1,0 +1,1 @@
+<title>Template:ScienceWorldBiography</title><text>Eric W. Weisstein, ''[http://scienceworld.wolfram.com/biography/{{{urlname}}}.html {{{title}}}]'' at [[ScienceWorld]].<noinclude> [[Category:Specific-source templates|ScienceWorldBiography]] </noinclude></text>

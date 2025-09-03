@@ -1,0 +1,1 @@
+<title>Wikipedia:CHECKUSER</title><text>#REDIRECT [[Wikipedia:Administrators#CheckUsers]] {{R from shortcut}}</text>

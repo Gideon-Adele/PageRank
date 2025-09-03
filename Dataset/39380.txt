@@ -1,0 +1,1 @@
+<title>Template:Avon</title><text>'''[[Avon Tyres|<span style="padding:1px 4px; color:#FFFFFF; background-color:#000000;">A</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

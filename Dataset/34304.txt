@@ -1,0 +1,1 @@
+<title>Template:HTI</title><text>{{flag|Haiti}}<noinclude> [[Category:Flag templates]] [[Category:Haiti templates]] </noinclude></text>

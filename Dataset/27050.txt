@@ -1,0 +1,1 @@
+<title>Template:RfA</title><text><includeonly> ===[[User:{{{1|}}}|{{{1|}}}]]===  '''Ends on ''{{{2|}}}'''''  {{{3|}}} </includeonly><includeonly>~~</includeonly><includeonly>~~  ''Candidate's acceptance:''  ==== Support ====  ==== Oppose ====  ==== Comments ==== </includeonly><noinclude> {{documentation}} </noinclude></text>

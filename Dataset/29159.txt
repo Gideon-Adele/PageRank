@@ -1,0 +1,1 @@
+<title>Category:Multilingual support templates</title><text>{{template category}} <!--Categories--> [[Category:Language templates]]  <!--Other languages--></text>

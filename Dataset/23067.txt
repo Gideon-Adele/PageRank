@@ -1,0 +1,1 @@
+<title>Template:Smaller</title><text>{{Resize|90%|{{{1}}}}}<noinclude> {{Documentation|Template:Resize/doc}} {{/TemplateData}} </noinclude></text>

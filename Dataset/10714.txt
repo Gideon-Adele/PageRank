@@ -1,0 +1,1 @@
+<title>Template:Wikinews</title><text>{{sister | project = wikinews | position = {{{position|}}} | text = [[Wikinews]] has [[news]] related to this article: '''''{{sec link auto| wikinews | {{{1| Special:Search/{{PAGENAME}} }}} | {{{2| {{{1| {{PAGENAME}} }}} }}} }}''''' }}<noinclude> <noinclude> [[Category:Sister project templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country data Sovereign Military Order of Malta</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Sovereign Military Order of Malta | flag alias = Flag of the Order of St. John (various).svg | size = {{{size|}}} | name = {{{name|}}} <noinclude> | redir1 = SMOM | related1 = Malta </noinclude> }}</text>

@@ -1,0 +1,1 @@
+<title>Template:SLE</title><text>{{flag|Sierra Leone}}<noinclude> {{flag template documentation|Sierra Leone|SLE|SLE|SLE}} [[Category:Sierra Leone templates]] </noinclude></text>

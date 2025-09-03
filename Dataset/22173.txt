@@ -1,0 +1,1 @@
+<title>Template:KAZ</title><text>{{flag|Kazakhstan}}<noinclude> {{flag template documentation|Kazakhstan|KAZ|KAZ|KAZ}} [[Category:Kazakhstan templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:GUY</title><text>{{flag|Guyana}}<noinclude> [[Category:Flag templates]] [[Category:Guyana templates]] </noinclude></text>

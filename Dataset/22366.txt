@@ -1,0 +1,1 @@
+<title>Template:USA</title><text>{{flag|United States}}<noinclude> {{flag template documentation|United States|USA|USA|USA}}  [[Category:United States templates]] </noinclude></text>

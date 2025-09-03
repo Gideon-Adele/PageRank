@@ -1,0 +1,1 @@
+<title>Template:ESP</title><text>{{flag|Spain}}<noinclude> {{flag template documentation|Spain|ESP|ESP}} [[Category:Spain templates]] </noinclude></text>

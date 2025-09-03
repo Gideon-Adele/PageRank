@@ -1,0 +1,1 @@
+<title>Template:Vertebrates</title><text>{| class="navbox" align="center" ! style="background: #ccccff" | [[Vertebrate]]s |- | [[Amphibian]] &bull; [[Bird]] &bull; [[Fish]] &bull; [[Mammal]] &bull; [[Reptile]] |}<noinclude>  [[Category:Biology navigational boxes]] [[Category:Vertebrates|]] </noinclude></text>

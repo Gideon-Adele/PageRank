@@ -1,0 +1,1 @@
+<title>Template:Tv.com</title><text>[http://tv.com/show/{{{1}}}/summary.html ''{{{2|{{{name|{{PAGENAME}}}}}}}}''] at [[TV.com]]<noinclude><!-- {{/doc}}--> [[Category:Performing arts external link templates]] </noinclude></text>

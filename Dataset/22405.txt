@@ -1,0 +1,1 @@
+<title>Template:User movies</title><text>{{userbox|#bbbbbb|#eeeeee|[[Image:Video-x-generic.svg|42px]] |This user loves '''[[movie]]s'''.}}<noinclude> [[Category:Interest userbox templates|Movies]]  </noinclude></text>

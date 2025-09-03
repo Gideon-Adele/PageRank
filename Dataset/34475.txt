@@ -1,0 +1,1 @@
+<title>Template:Indef</title><text>#REDIRECT [[Template:Blocked user]]</text>

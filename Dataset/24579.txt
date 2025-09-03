@@ -1,0 +1,1 @@
+<title>Template:Colourswatch/2</title><text>{| style="border: #a9a9a9 solid 1px;" align="right" |- ! This box shows the {{{colour|color}}} {{{colourname|&nbsp;}}}. |- | width="150" height="150" style="border-top: #a9a9a9 solid 1px; background:{{{hexcode}}}" | &nbsp; |}<noinclude> [[Category:Color templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Click</title><text><includeonly>[[Image:{{{image|Transparent.gif}}}|{{{size|{{#iferror: {{#expr:{{{width}}} > 0 }} |{{{width|}}}|{{{width}}}{{#if:{{{height|}}}|{{#iferror: {{#expr:{{{height}}} > 0 }}||x{{{height}}}}}px|px}}}}}}}|link={{{link|Main Page}}}|{{{title|{{{link}}}}}}]]</includeonly><noinclude> {{documentation}} </noinclude></text>

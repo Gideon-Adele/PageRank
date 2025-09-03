@@ -1,0 +1,1 @@
+<title>Template:CURRENTJULIANDAY</title><text>{{JULIANDAY|{{CURRENTYEAR}}|{{CURRENTMONTH}}|{{CURRENTDAY}}|{{CURRENTHOUR}}|{{CURRENTMINUTE}}}}<noinclude>{{template doc}} [[or::CURRENTJULIANDAY/doc]] [[km::CURRENTJULIANDAY/doc]] </noinclude></text>

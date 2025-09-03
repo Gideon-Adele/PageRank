@@ -1,0 +1,1 @@
+<title>Template:Col-end</title><text><!-- Table syntax must be on new-line --> |}</div><noinclude> {{documentation}} </noinclude></text>

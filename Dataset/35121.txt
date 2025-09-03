@@ -1,0 +1,1 @@
+<title>Template:S-non</title><text>|width="30%" align="center" rowspan="{{{rows}}}"|'''{{{reason}}}'''{{#if:{{{reason2|}}}|<br><div style="font-size:90%">{{{reason2}}}</div>}}<noinclude>[[Category:Succession templates|{{PAGENAME}}]]</noinclude></text>

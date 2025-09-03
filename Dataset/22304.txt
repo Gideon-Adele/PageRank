@@ -1,0 +1,1 @@
+<title>Template:TZA</title><text>{{flag|Tanzania}}<noinclude> {{flag template documentation|Tanzania|TZA|TAN|TAN}} [[Category:Tanzania templates]] </noinclude></text>

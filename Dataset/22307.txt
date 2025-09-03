@@ -1,0 +1,1 @@
+<title>Template:TLS</title><text>{{flag|Timor-Leste}}<noinclude> {{flag template documentation|Timor-Leste|TLS|TLS|TLS}} [[Category:East Timor templates]] </noinclude></text>

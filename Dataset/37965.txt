@@ -1,0 +1,1 @@
+<title>Template:Country data Northern Mariana Islands</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Northern Mariana Islands | flag alias = Flag of the Northern Mariana Islands.svg | alt attribute = Flag of the Northern Mariana Islands | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} <noinclude> | redir1 = MNP </noinclude> }}</text>

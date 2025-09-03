@@ -1,0 +1,1 @@
+<title>Template:Taxobox norank entry</title><text>|- valign=top |(unranked)||{{{taxon}}}<noinclude> [[Category:Biology templates]] </noinclude></text>

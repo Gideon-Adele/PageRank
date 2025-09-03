@@ -1,0 +1,1 @@
+<title>Template:CUW</title><text>{{flag|Curaao}}<noinclude> {{flag template documentation|Curaao|CUW||CUR}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Chembox IUPACName</title><text>| [[IUPAC nomenclature|IUPAC name]] | {{{value}}} |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

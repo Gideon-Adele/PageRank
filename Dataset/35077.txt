@@ -1,0 +1,1 @@
+<title>Template:Bu</title><text><includeonly><big><u>{{{1}}}</u></big>{{ #if:  {{{2|}}} | {{{2}}} | }}</includeonly><noinclude> {{template doc}} <!-- Add cats and interwikis to the /doc subpage, not here! --> </noinclude></text>

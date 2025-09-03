@@ -1,0 +1,1 @@
+<title>Wikipedia:POLICY</title><text>#REDIRECT [[Wikipedia:Rules]] {{R from shortcut}}</text>

@@ -1,0 +1,1 @@
+<title>Template:IDN</title><text>{{flag|Indonesia}}<noinclude> {{flag template documentation|Indonesia|IDN|INA|IDN}}  [[Category:Indonesia templates]] </noinclude></text>

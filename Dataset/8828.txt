@@ -1,0 +1,1 @@
+<title>Template:Clean-up</title><text>#REDIRECT [[Template:Cleanup]]</text>

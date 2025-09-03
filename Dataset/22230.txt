@@ -1,0 +1,1 @@
+<title>Template:NLD</title><text>{{flag|Netherlands}}<noinclude> {{flag template documentation|Netherlands|NLD|NED|NED}}  [[Category:Netherlands templates]] </noinclude></text>

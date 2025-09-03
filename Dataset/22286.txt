@@ -1,0 +1,1 @@
+<title>Template:RWA</title><text>{{flag|Rwanda}}<noinclude> {{flag template documentation|Rwanda|RWA|RWA|RWA}} [[Category:Rwanda templates]] </noinclude></text>

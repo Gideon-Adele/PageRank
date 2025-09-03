@@ -1,0 +1,1 @@
+<title>Template:NGA</title><text>{{flag|Nigeria}}<noinclude> {{flag template documentation|Nigeria|NGA|NGR|NGA}}  [[Category:Nigeria templates]] </noinclude></text>

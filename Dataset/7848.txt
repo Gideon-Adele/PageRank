@@ -1,0 +1,1 @@
+<title>Weeks</title><text>#REDIRECT [[Week]] {{R from plural}}</text>

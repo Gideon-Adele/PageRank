@@ -1,0 +1,1 @@
+<title>Template:Abs</title><text><includeonly>{{#if:{{{1|}}}|{{#ifexpr:({{{1}}})>=0|{{#expr:({{{1}}})}}|{{#expr:-({{{1}}})}}}}|}}</includeonly><noinclude>{{Template doc}} </noinclude></text>

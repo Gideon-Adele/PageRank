@@ -1,0 +1,1 @@
+<title>Template:Commonscat</title><text>#REDIRECT [[Template:Commons category]]</text>

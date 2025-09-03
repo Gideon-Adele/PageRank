@@ -1,0 +1,1 @@
+<title>Template:Country flagcountry</title><text>#REDIRECT [[Template:Flagicon/core]]</text>

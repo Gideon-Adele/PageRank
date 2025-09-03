@@ -1,0 +1,1 @@
+<title>Template:Userbot</title><text>#REDIRECT [[Template:Bot]]</text>

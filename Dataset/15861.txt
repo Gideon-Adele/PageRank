@@ -1,0 +1,1 @@
+<title>Category:IDEs</title><text><noinclude>This is a list of IDEs (Integrated Development Environments) and compilers for programming languages</noinclude>  [[Category:Computer science]]</text>

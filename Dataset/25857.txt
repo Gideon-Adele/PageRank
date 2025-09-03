@@ -1,0 +1,1 @@
+<title>MediaWiki:Viewpagelogs</title><text>See logs for this page</text>

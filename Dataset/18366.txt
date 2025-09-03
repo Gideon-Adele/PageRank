@@ -1,0 +1,1 @@
+<title>Template:Nihongo</title><text><includeonly>{{#invoke:Nihongo|nihongo}}</includeonly><noinclude> {{documentation}} <!-- Add categories to the /doc subpage and interwikis to Wikidata. --> </noinclude></text>

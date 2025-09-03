@@ -1,0 +1,1 @@
+<title>Template:Chembox MolarMass</title><text>| [[Molar mass]] | {{{value}}}{{#if:{{{value2|}}}| {{{value2}}}}} |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

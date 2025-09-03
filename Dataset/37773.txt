@@ -1,0 +1,1 @@
+<title>Category:Integers</title><text>The [[integer]]s start with [[negative number]]s (-1,-2,-3,-4,...), then 0, then [[positive number]]s (1,2,3,4,...).  Integers are whole numbers, which do not have to be written in fraction form. They are represented by the letter 'Z'. {{Commonscat|Integers}}  [[Category:Numbers]] [[Category:Number theory]]</text>

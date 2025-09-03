@@ -1,0 +1,1 @@
+<title>Wikipedia:Bots/links</title><text>{{nowrap|[[User:{{{1}}}|{{{1}}}]] ([[User talk:{{{1}}}|t]] &middot; [[Special:Contributions/{{{1}}}|c]])}}</text>

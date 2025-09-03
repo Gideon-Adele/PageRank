@@ -1,0 +1,1 @@
+<title>Template:Notsimple</title><text>#REDIRECT [[Template:complex]]</text>

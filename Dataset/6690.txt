@@ -1,0 +1,1 @@
+<title>Template:User en</title><text>{{userbox-level | level    =  | id       = [[English language|en]] | info     = This user is a '''[[:Category:User en-N|native speaker]]''' of the '''[[English&nbsp;language]]'''. | nocat = {{{nocat|false}}} | usercategory = User en-N }}<noinclude> {{documentation}} </noinclude></text>

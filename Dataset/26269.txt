@@ -1,0 +1,1 @@
+<title>Template:Min</title><text><includeonly>{{#invoke:Math|min}}</includeonly><noinclude> {{Documentation}} </noinclude></text>

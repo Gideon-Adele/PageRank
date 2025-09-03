@@ -1,0 +1,1 @@
+<title>Category:Interwiki link templates</title><text>{{template category}} These are templates which link to the English Wikipedia's sister projects (primary rationale), or to other external pages.  {{Commonscat|Interwiki link templates}}  <!--Categories--> [[Category:External link templates]]  <!--Other languages--></text>

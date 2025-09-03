@@ -1,0 +1,1 @@
+<title>Template:PAK</title><text>{{flag|Pakistan}}<noinclude> [[Category:Flag templates]] [[Category:Pakistan templates]] </noinclude></text>

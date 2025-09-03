@@ -1,0 +1,1 @@
+<title>Template:Imdb title</title><text>#REDIRECT [[Template:IMDb title]]</text>

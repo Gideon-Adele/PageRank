@@ -1,0 +1,1 @@
+<title>Template:Qd-notable</title><text>{{QD|A4|<noinclude>cat=</noinclude>}}<includeonly>[[Category:Quick deletion requests|{{PAGENAME}}]]</includeonly> <noinclude> [[Category:Deletion templates]] </noinclude></text>

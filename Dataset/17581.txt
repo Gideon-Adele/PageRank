@@ -1,0 +1,1 @@
+<title>Template:Basilicata</title><text>{{Navbox |name = Marche |title = [[Europe]] {{!}} [[Italy]] {{!}} [[Basilicata]] |list1 = [[Province of Matera|Matera]] {{!}} [[Province of Potenza|Potenza]]}}<noinclude> [[Category:Italy navigational boxes]] [[Category:Italy region templates]] [[Category:Basilicata|]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:MEX</title><text>{{flag|Mexico}}<noinclude> [[Category:Flag templates]]  [[Category:Mexico templates]] </noinclude></text>

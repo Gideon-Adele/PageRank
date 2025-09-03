@@ -1,0 +1,1 @@
+<title>Template:US</title><text>#REDIRECT [[Template:USA]]</text>

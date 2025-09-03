@@ -1,0 +1,1 @@
+<title>Template:Country data North Dakota</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = North Dakota | flag alias = Flag of North Dakota.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

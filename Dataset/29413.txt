@@ -1,0 +1,1 @@
+<title>Template:Clerk-note</title><text>[[File:Symbol comment vote.svg|20px|alt=]]&nbsp;'''Clerk note:'''<noinclude> {{documentation}} </noinclude></text>

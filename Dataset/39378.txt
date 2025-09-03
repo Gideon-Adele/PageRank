@@ -1,0 +1,1 @@
+<title>Template:Michelin</title><text>'''[[Michelin|<span style="padding:1px 3px; color:white; background-color:#00008b;">M</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

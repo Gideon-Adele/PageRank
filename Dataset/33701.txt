@@ -1,0 +1,1 @@
+<title>Category:Wikisource link templates</title><text>{{template category}} [[Category:Sister project templates]]</text>

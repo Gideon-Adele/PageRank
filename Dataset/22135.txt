@@ -1,0 +1,1 @@
+<title>Template:FIN</title><text>{{flag|Finland}}<noinclude> {{flag template documentation|Finland|FIN|FIN|FIN}} [[Category:Finland templates]] </noinclude></text>

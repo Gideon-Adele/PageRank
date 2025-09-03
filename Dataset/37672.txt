@@ -1,0 +1,1 @@
+<title>Template:Pron-en</title><text><includeonly>pronounced <span title="Pronunciation in IPA" class="IPA">[[Help:Pronunciation|/{{{1}}}/]]</span></includeonly><noinclude>{{Documentation}}</noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country data New Mexico</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = New Mexico | flag alias = Flag of New Mexico.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

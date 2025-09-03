@@ -1,0 +1,1 @@
+<title>Template:AUT</title><text>{{flag|Austria}}<noinclude> {{flag template documentation|Austria|AUT|AUT|AUT}} [[Category:Austria templates]] </noinclude></text>

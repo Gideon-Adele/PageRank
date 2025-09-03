@@ -1,0 +1,1 @@
+<title>Template:NAM</title><text>{{flag|Namibia}}<noinclude> {{flag template documentation|Namibia|NAM|NAM|NAM}} [[Category:Namibia templates]] </noinclude></text>

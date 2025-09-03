@@ -1,0 +1,1 @@
+<title>Template:Country data land</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = land | flag alias = Flag of land.svg | link alias-football = land Islands national football team | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} | altvar = {{{altvar|}}} <noinclude> | redir1 = ALA | redir2 = land Islands </noinclude> }}</text>

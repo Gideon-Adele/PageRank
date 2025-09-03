@@ -1,0 +1,1 @@
+<title>Template:Chembox image2</title><text>| align="center" colspan="2" bgcolor="#ffffff" | [[Image:{{{File}}}|{{{Size}}}]] |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

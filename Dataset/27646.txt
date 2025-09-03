@@ -1,0 +1,1 @@
+<title>Template:CongBio2</title><text>* [http://bioguide.congress.gov/scripts/biodisplay.pl?index={{{1}}} Biography] at the ''[[Biographical Directory of the United States Congress]]'' * [http://projects.washingtonpost.com/congress/members/{{{1}}} Voting record] maintained by ''[[The Washington Post]]''<noinclude> {{documentation}} </noinclude></text>

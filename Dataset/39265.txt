@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-exlinks</title><text>Open other websites links in a new tab/window</text>

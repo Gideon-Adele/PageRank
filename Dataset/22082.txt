@@ -1,0 +1,1 @@
+<title>Template:CHL</title><text>{{flag|Chile}}<noinclude> {{flag template documentation|Chile|CHL|CHI|CHI}} [[Category:Chile templates]] </noinclude></text>

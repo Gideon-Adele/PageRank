@@ -1,0 +1,1 @@
+<title>Template:GER</title><text>{{flag|Germany}}<noinclude> [[Category:Flag templates]] [[Category:Germany templates]] </noinclude></text>

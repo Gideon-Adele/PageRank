@@ -1,0 +1,1 @@
+<title>Template:VIR</title><text>{{flag|United States Virgin Islands}}<noinclude> {{flag template documentation|United States Virgin Islands|VIR|ISV|VIR}} [[Category:US Virgin Islands templates]] </noinclude></text>

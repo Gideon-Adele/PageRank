@@ -1,0 +1,1 @@
+<title>Template:Tv.com show</title><text>[http://www.tv.com/show/{{{1|{{{id}}}}}}/summary.html ''{{{2|{{{title|{{PAGENAME}}}}}}}}''] at [[TV.com]]<noinclude> {{documentation}} </noinclude></text>

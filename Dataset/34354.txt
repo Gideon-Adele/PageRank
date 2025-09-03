@@ -1,0 +1,1 @@
+<title>Template:HKG</title><text>{{flag|Hong Kong}}<noinclude> [[Category:Flag templates]] [[Category:Hong Kong templates]] </noinclude></text>

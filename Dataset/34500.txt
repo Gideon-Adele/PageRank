@@ -1,0 +1,1 @@
+<title>Category:Country data templates with distinct shortname</title><text>{{template category}} [[Category:Flag templates]]</text>

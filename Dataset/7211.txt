@@ -1,0 +1,1 @@
+<title>Template:Med-stub</title><text>{{stub-template | image      = Star of life3.svg | image_size = 30px | image_alt  =  | category   = Medicine stubs | subject    = medicine | prefix     =  | suffix     =  }}<noinclude> [[Category:Templates with categories]] [[Category:Exclude in print]]  </noinclude></text>

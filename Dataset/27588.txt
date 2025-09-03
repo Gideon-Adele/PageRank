@@ -1,0 +1,1 @@
+<title>Nations</title><text>#REDIRECT [[Nation]] {{R from plural}}</text>

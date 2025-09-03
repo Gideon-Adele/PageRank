@@ -1,0 +1,1 @@
+<title>Children</title><text>#REDIRECT [[Child]] {{R from plural}}</text>

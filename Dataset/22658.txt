@@ -1,0 +1,1 @@
+<title>Template:DZA</title><text>{{flag|Algeria}}<noinclude> {{flag template documentation|Algeria|DZA|ALG|ALG}} [[Category:Algeria templates]] </noinclude></text>

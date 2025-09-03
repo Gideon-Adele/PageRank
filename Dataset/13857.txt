@@ -1,0 +1,1 @@
+<title>Puppies</title><text>#REDIRECT [[dog]]</text>

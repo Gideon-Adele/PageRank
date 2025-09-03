@@ -1,0 +1,1 @@
+<title>Binary exponentiation</title><text>#REDIRECT[[Exponentiation by squaring]]</text>

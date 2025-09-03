@@ -1,0 +1,1 @@
+<title>Template:Harvard citation</title><text><includeonly>{{#invoke:Footnotes|harvard_citation |bracket_left= ( |bracket_right = ) }}</includeonly><noinclude> {{documentation}} </noinclude></text>

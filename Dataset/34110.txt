@@ -1,0 +1,1 @@
+<title>Template:Country data United States Minor Outlying Islands</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = United States Minor Outlying Islands | flag alias = Flag of the United States.svg | size = {{{size|}}} | name = {{{name|}}} <noinclude> | redir1 = UMI </noinclude> }}</text>

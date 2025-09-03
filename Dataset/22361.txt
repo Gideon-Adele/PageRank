@@ -1,0 +1,1 @@
+<title>Template:UGA</title><text>{{flag|Uganda}}<noinclude> {{flag template documentation|Uganda|UGA|UGA|UGA}} [[Category:Uganda templates]] </noinclude></text>

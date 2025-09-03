@@ -1,0 +1,1 @@
+<title>Template:Market-forms-footer</title><text>{{NavigationBox  | Title = Different [[Market forms]]  | Color =   | Image =   | List = [[Perfect competition]]&nbsp; [[Monopolistic competition]]&nbsp; [[Oligopoly]]&nbsp; [[Oligopsony]]&nbsp; [[Monopoly]]&nbsp; [[Natural monopoly]]&nbsp;  [[Monopsony]]  | Category =   | Summary =  }} [[Category:Market forms]]</text>

@@ -1,0 +1,1 @@
+<title>Template:RUS</title><text>{{flag|Russia}}<noinclude> {{flag template documentation|Russia|RUS|RUS|RUS}}  [[Category:Russia templates]] </noinclude></text>

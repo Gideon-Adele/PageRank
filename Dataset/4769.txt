@@ -1,0 +1,1 @@
+<title>Years</title><text>#REDIRECT [[Year]] {{R from plural}}</text>

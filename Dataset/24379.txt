@@ -1,0 +1,1 @@
+<title>Template:Blockedsockpuppet</title><text>{{sockpuppet|{{{1|<nowiki>{{{1}}}</nowiki>}}}|confirmed|evidence={{{evidence|[[Special:Contributions/{{PAGENAME}}|contributions]]}}}<noinclude>|category=</noinclude>}}__NOINDEX__<noinclude> {{documentation}} </noinclude></text>

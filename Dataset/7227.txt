@@ -1,0 +1,1 @@
+<title>Template:Biology-stub</title><text>{{stub-template | image      = Morpho menelaus huebneri MHNT Male Dos.jpg | image_size = 30px | image_alt  =  | category   = Biology stubs | subject    = biology }}<noinclude> [[Category:Templates with categories]] [[Category:Exclude in print]] </noinclude></text>

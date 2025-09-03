@@ -1,0 +1,1 @@
+<title>Template:Senses</title><text>{| class=navbox ! [[Sensory system]] |- | [[Hearing]] &bull; [[Sight]] &bull; [[Touch]] &bull; [[Taste]] &bull; [[Olfaction|Smell]] &bull; [[Proprioception]] |}<noinclude> [[Category:Biology navigational boxes]] [[Category:Sensory system|]] </noinclude></text>

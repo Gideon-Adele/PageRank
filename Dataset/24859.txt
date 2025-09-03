@@ -1,0 +1,1 @@
+<title>Bugs</title><text>#redirect [[Bug]]</text>

@@ -1,0 +1,1 @@
+<title>Template:BFA</title><text>{{flag|Burkina Faso}}<noinclude> {{flag template documentation|Burkina Faso|BFA|BUR|BFA}} [[Category:Burkina Faso templates]] </noinclude></text>

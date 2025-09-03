@@ -1,0 +1,1 @@
+<title>Template:Max</title><text><includeonly>{{#invoke:Math|max}}</includeonly><noinclude> {{Documentation}} </noinclude></text>

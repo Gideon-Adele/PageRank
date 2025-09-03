@@ -1,0 +1,1 @@
+<title>Template:Signs of death</title><text>{| class="infobox" style="margin:0;" align=right width=10% class=toccolours |-align=center style="background:#f7f8ff" !Signs of [[death]] |-  | align=center | [[Pallor mortis]]<br> [[Algor mortis]]<br>  [[Rigor mortis]]<br> [[Livor mortis]] [[Decomposition]] |} <noinclude> [[Category:Death|]] </noinclude></text>

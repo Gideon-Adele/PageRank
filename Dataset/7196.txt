@@ -1,0 +1,1 @@
+<title>MediaWiki:Noimage</title><text>No file by this name exists, you can '''[[:Commons:Special:Search|search Wikimedia Commons]]''' for something like it or $1.</text>

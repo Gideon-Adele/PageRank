@@ -1,0 +1,1 @@
+<title>Template:PRT</title><text>{{flag|Portugal}}<noinclude> {{flag template documentation|Portugal|PRT|POR|POR}} [[Category:Portugal templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:ATG</title><text>{{flag|Antigua and Barbuda}}<noinclude> {{flag template documentation|Antigua and Barbuda|ATG|<!-- IOC code is ANT, but ANT is ISO code for Netherlands Antilles -->|ATG}} [[Category:Antigua and Barbuda templates]] </noinclude></text>

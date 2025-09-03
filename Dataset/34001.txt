@@ -1,0 +1,1 @@
+<title>Template:Cycling squad mid</title><text><includeonly>|} | width="1%" | {{Cycling squad columns}}</includeonly><noinclude> {{Documentation|Template:Cycling squad rider/doc}} [[Category:Cycling templates|{{PAGENAME}}]] </noinclude></text>

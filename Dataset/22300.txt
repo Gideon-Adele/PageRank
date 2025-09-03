@@ -1,0 +1,1 @@
+<title>Template:SVN</title><text>{{flag|Slovenia}}<noinclude> {{flag template documentation|Slovenia|SVN|SLO|SVN}} [[Category:Slovenia templates]] </noinclude></text>

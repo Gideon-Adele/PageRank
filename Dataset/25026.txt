@@ -1,0 +1,1 @@
+<title>Template:Lang</title><text><includeonly>{{#invoke:Lang|{{{fn|lang}}}}}</includeonly><noinclude> {{Documentation}} </noinclude></text>

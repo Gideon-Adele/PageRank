@@ -1,0 +1,1 @@
+<title>Template:User als</title><text>{{userbox-level | level   =  | id      = [[Alemannic language|als]] | info    = Dm User sy '''[[:Category:User als-N|Muetersprach]]''' isch '''[[:Category:User als|Alemannisch]]'''. | nocat   = {{{nocat|}}} | usercategory  = User als | usercategory2 = User als-N }}<noinclude> [[Category:Language userbox templates|a]] </noinclude></text>

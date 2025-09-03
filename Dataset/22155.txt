@@ -1,0 +1,1 @@
+<title>Template:IRN</title><text>{{flag|Iran}}<noinclude> [[Category:Flag templates]]  [[Category:Iran templates]] </noinclude></text>

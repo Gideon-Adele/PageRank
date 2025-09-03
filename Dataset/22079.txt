@@ -1,0 +1,1 @@
+<title>Template:CAN</title><text>{{flag|Canada}}<noinclude> {{flag template documentation|Canada|CAN|CAN|CAN}} [[Category:Canada templates]] </noinclude></text>

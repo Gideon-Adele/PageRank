@@ -1,0 +1,1 @@
+<title>Template:CSK</title><text>{{flag|Czechoslovakia}}<noinclude> {{flag template documentation|Czechoslovakia|CSK|TCH|TCH}} [[Category:Czechoslovakia templates]] </noinclude></text>

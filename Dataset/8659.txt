@@ -1,0 +1,1 @@
+<title>Movies</title><text>#REDIRECT [[Movie]] {{R from plural}}</text>

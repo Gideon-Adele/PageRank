@@ -1,0 +1,1 @@
+<title>Template:Coor dms2dec</title><text>#REDIRECT [[Template:Coord/dms2dec]]</text>

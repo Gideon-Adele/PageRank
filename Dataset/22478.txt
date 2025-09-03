@@ -1,0 +1,1 @@
+<title>Category:Beetles</title><text>{{Taxobox | color = rgb(220,220,183) | name = Beetles | regnum = [[:category:Animals|Animal]]ia | phylum = [[:Category:Arthropods|Arthropod]]a | class = [[:Category:Insects|Insecta]] |ordo = '''''Coleoptera''''' }}{{catmore|Beetle}} {| |- |{{wikispecies|Coleoptera}} |{{Commonscat|Coleoptera}} |}  [[Category:Insects]]</text>

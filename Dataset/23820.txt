@@ -1,0 +1,1 @@
+<title>Category:Cryptography</title><text>{{cat main}} {{Commonscat|Cryptography}} [[Category:Theoretical computer science]] [[Category:Secrecy]] [[Category:Espionage]]</text>

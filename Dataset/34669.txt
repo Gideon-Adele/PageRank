@@ -1,0 +1,1 @@
+<title>Template:Country data British Columbia</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = British Columbia | flag alias = Flag of British Columbia.svg | flag alias-1906 = Hypothetical flag of British Columbia, 19061960.png | size = {{{size|}}} | name = {{{name|}}} | variant = {{{variant|}}} <noinclude> | var1 = 1906 </noinclude> }}</text>

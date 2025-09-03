@@ -1,0 +1,1 @@
+<title>Template:SMR</title><text>{{flag|San Marino}}<noinclude> {{flag template documentation|San Marino|SMR|SMR|SMR}} [[Category:San Marino templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country data Rhode Island</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Rhode Island | flag alias = Flag of Rhode Island.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

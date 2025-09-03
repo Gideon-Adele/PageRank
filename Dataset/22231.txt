@@ -1,0 +1,1 @@
+<title>Template:NOR</title><text>{{flag|Norway}}<noinclude> {{flag template documentation|Norway|NOR|NOR|NOR}} [[Category:Norway templates]] </noinclude></text>

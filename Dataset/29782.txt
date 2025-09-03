@@ -1,0 +1,1 @@
+<title>MediaWiki:Editingold</title><text><div id="editingold" style="background: #FFBDBD; border: 1px solid #BB7979; color: #000000; font-weight: bold; margin: 2em 0 1em; padding: .5em 1em; vertical-align: middle; clear: both;"><center>WARNING: You are changing an old version of this page. If you save it, any changes made since then will be lost.</center></div></text>

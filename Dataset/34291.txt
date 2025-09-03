@@ -1,0 +1,1 @@
+<title>Template:Country data Hesse</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Hesse | flag alias = Flag of Hesse.svg | flag alias-state=Flag of Hesse (state).svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} | variant = {{{variant|}}} <noinclude> | var1 = state  </noinclude> }}<noinclude>   </noinclude></text>

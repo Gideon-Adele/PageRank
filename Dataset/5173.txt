@@ -1,0 +1,1 @@
+<title>Template:UK</title><text>#REDIRECT [[Template:GBR]]</text>

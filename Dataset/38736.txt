@@ -1,0 +1,1 @@
+<title>Wireless Application Protocol</title><text>The '''Wireless Application Protocol''' (''WAP'') is a [[protocol]]. It was made to allow devices like [[mobile phone]]s to access the [[internet]].   {{Tech-stub}}  [[Category:Internet]] [[Category:Computer protocols]]</text>

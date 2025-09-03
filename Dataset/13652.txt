@@ -1,0 +1,1 @@
+<title>Template:Noupload</title><text>#REDIRECT [[Template:Uw-upload]]</text>

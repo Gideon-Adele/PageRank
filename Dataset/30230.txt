@@ -1,0 +1,1 @@
+<title>Template:Allmusicguide</title><text>[http://allmusic.com/cg/amg.dll?p=amg&sql={{{id|{{{1|}}}}}} {{{label|{{{2|{{PAGENAME}}}}}}}}] at [[All Music Guide]]<noinclude> [[Category:Music external link templates]] </noinclude></text>

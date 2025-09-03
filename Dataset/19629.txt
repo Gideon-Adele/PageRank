@@ -1,0 +1,1 @@
+<title>Blogs</title><text>#REDIRECT [[Blog]]</text>

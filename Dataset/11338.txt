@@ -1,0 +1,1 @@
+<title>Planets</title><text>#REDIRECT [[Planet]] {{R from plural}}</text>

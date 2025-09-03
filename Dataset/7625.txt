@@ -1,0 +1,1 @@
+<title>Read only memory</title><text>#redirect [[read-only memory]]</text>

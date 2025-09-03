@@ -1,0 +1,1 @@
+<title>Template:SCO</title><text>{{flag|Scotland}}<noinclude> [[Category:Flag templates|{{PAGENAME}}]] [[Category:Scotland templates]] </noinclude></text>

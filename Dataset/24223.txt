@@ -1,0 +1,1 @@
+<title>Template:Userboxbreak</title><text><noinclude>{{userboxtop}}</noinclude> |- ! <big>{{{1|{{{toptext|[[Wikipedia:Userboxes|<hr />]]}}}}}}</big> |- |<noinclude> {{userboxbottom}} <br clear="both" /> {{documentation}} {{nobots}}</noinclude></text>

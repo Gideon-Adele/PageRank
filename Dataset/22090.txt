@@ -1,0 +1,1 @@
+<title>Template:CUB</title><text>{{flag|Cuba}}<noinclude> {{flag template documentation|Cuba|CUB|CUB|CUB}} [[Category:Cuba templates]] </noinclude></text>

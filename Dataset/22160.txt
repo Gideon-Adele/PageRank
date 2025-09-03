@@ -1,0 +1,1 @@
+<title>Template:JPN</title><text>{{flag|Japan}}<noinclude> {{flag template documentation|Japan|JPN|JPN|JPN}}  [[Category:Japan templates]] </noinclude></text>

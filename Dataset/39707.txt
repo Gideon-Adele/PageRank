@@ -1,0 +1,1 @@
+<title>Arena (web browser)</title><text>'''Arena''' is a [[web browser]] made by the [[W3C]] for testing support for [[HTML|HTML 3]] and [[Cascading Style Sheets]].  ==Other websites== {{Cite web  |url= http://www.w3.org/Arena/  |title=Welcome to Arena  |work=w3.org  |accessdate=13 April 2010 }}  {{Tech-stub}} [[Category:web browsers]]</text>

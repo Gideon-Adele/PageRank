@@ -1,0 +1,1 @@
+<title>Template:Row</title><text>#REDIRECT [[Template:Infobox/row]]</text>

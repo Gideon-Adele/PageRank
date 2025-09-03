@@ -1,0 +1,1 @@
+<title>Template:ABW</title><text>{{flag|Aruba}}<noinclude> {{flag template documentation|Aruba|ABW|ARU|ARU}} [[Category:Aruba templates]] </noinclude></text>

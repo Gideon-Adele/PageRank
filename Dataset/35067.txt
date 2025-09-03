@@ -1,0 +1,1 @@
+<title>Template:Evaldemo</title><text><includeonly>{&#123;<small>&#160;</small><code>{{{subst|}}}{{{1}}}</code><small>&#160;</small>&#125;} {{{{{subst|}}}#ifeq:{{{2|+}}}|{{{2|-}}}|{{{2}}}|{{{s|gives}}}}} {{{{{subst|}}}{{{1}}}}}</includeonly><noinclude>{{template doc}}<!-- all meta data transcluded from doc --></noinclude></text>

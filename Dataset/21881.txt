@@ -1,0 +1,1 @@
+<title>Template:MDA</title><text>{{flag|Moldova}}<noinclude> [[Category:Flag templates]]  [[Category:Moldova templates]] </noinclude></text>

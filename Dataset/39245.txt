@@ -1,0 +1,1 @@
+<title>Template:PAGENAMEU/doc</title><text>{{documentation subpage}} <!-- EDIT TEMPLATE DOCUMENTATION BELOW THIS LINE --> This template will render the PAGENAME of the current article with spaces replaced by "+"s.  <includeonly> [[Category:Function templates|{{PAGENAME}}]] </includeonly></text>

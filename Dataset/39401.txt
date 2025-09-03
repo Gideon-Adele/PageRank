@@ -1,0 +1,1 @@
+<title>Template:Editcount</title><text>[https://tools.wmflabs.org/xtools/pcount/index.php?name={{urlencode:{{{1}}}}}&lang=simple&wiki=wikipedia {{{2|Edit count for {{{1}}}}}}]<noinclude> {{documentation}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:TCA</title><text>{{flag|Turks and Caicos Islands}}<noinclude> {{flag template documentation|Turks and Caicos Islands|TCA||TCA}} [[Category:Turks and Caicos Islands templates]] </noinclude></text>

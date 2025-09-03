@@ -1,0 +1,1 @@
+<title>Template:Storm path</title><text><includeonly>{{#ifexist:media:{{{1|{{PAGENAME}} track.png}}}|[[File:{{{1|{{PAGENAME}} track.png}}}|thumb|{{{2|left}}}|{{{size|{{{3|frameless}}}}}}|alt={{{alt|}}}|{{{caption|{{{4|Storm path}}}}}}]]}}</includeonly><noinclude> {{documentation}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Palm OS</title><text>'''Palm OS''' is an [[operating system]] that is made to work on small [[computer ]]devices, mostly [[Personal Digital Assistant]]s. Palm OS was first released in 1996, when the Palm 1000 was released.  {{tech-stub}}  [[Category:operating systems]]</text>

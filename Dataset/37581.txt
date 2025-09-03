@@ -1,0 +1,1 @@
+<title>Category:Wikipedia metatemplates</title><text>{{template category}} {{Commonscat|Commons metatemplates}}  [[Category:Wikipedia templates|Metatemplates]]</text>

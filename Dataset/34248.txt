@@ -1,0 +1,1 @@
+<title>Template:ISL</title><text>{{flag|Iceland}}<noinclude> [[Category:Flag templates]] [[Category:Iceland templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Pad2digit</title><text>{{#ifeq:x{{{1}}}|x0|00|{{padleft:{{{1}}}|2|0}}}}<noinclude>   </noinclude></text>

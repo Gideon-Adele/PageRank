@@ -1,0 +1,1 @@
+<title>Template:Cycling squad rider</title><text><includeonly>|- | style="text-align: left;" colspan="2" |{{flagathlete|{{{name}}}|{{{nat}}}}} {{#if:{{{other| }}}|''({{{other}}})''}} |{{{birthdate}}}</includeonly><noinclude> {{Documentation}} [[Category:Cycling templates]] </noinclude></text>

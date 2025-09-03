@@ -1,0 +1,1 @@
+<title>Template:Bridgestone</title><text>'''[[Bridgestone|<span style="padding:1px 4px; color:white; background-color:#f90000;">B</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Lang-la</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=la }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Italic multilingual support templates|Lang-la]] </noinclude></text>

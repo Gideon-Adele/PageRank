@@ -1,0 +1,1 @@
+<title>Template:Chembox MeltingPt</title><text>| [[Melting point]] | {{{data|}}} <!-- keep newline -->  |-<noinclude>{{documentation}}</noinclude></text>

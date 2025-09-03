@@ -1,0 +1,1 @@
+<title>MediaWiki:Bureaucratlogentry</title><text>set rights for "$1"</text>

@@ -1,0 +1,1 @@
+<title>Template:Tlp</title><text>#REDIRECT [[Template:Template link with parameters]]  {{R from move}}</text>

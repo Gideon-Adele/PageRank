@@ -1,0 +1,1 @@
+<title>Template:FishBase genus</title><text>[http://www.fishbase.org/Eschmeyer/GeneraSummary.cfm?ID={{{genus}}} "{{{genus}}}"]. ''[[FishBase]].'' Ed. Ranier Froese and Daniel Pauly. {{{month}}} {{{year}}} version. N.p.: FishBase, {{{year}}}.<noinclude> [[Category:External link templates]] [[Category:Taxonomy templates]] </noinclude></text>

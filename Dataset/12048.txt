@@ -1,0 +1,1 @@
+<title>Template:Coor dm</title><text>[http://tools.wmflabs.org/geohack/geohack.php/index.php?params={{{1}}}_{{{2}}}_{{{3}}}_{{{4}}}_{{{5}}}_{{{6}}}_{{{7}}} {{{1}}}{{{2}}}&#x2032;{{{3}}} {{{4}}}{{{5}}}&#x2032;{{{6}}}]<noinclude>  [[Category:Coordinates templates|{{PAGENAME}}]] </noinclude></text>

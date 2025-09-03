@@ -1,0 +1,1 @@
+<title>Template:Geobox coor</title><text>#REDIRECT[[Template:Coord]]</text>

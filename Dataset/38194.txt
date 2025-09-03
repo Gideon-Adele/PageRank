@@ -1,0 +1,1 @@
+<title>Template:Lang-az</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=az }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Turkic multilingual support templates]] </noinclude></text>

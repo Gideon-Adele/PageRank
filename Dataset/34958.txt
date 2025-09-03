@@ -1,0 +1,1 @@
+<title>Template:Lang-ga</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=ga }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Celtic multilingual support templates]] </noinclude></text>

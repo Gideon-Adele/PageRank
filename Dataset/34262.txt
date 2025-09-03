@@ -1,0 +1,1 @@
+<title>Template:LIE</title><text>{{flag|Liechtenstein}}<noinclude> [[Category:Flag templates]] [[Category:Liechtenstein templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Sci-stub</title><text>{{stub-template | image      = Science-symbol-2.svg | image_size = 30px | image_alt  =  | category   = Science stubs | subject    = science }}<noinclude> [[Category:Templates with categories]] [[Category:Exclude in print]]  </noinclude></text>

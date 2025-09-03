@@ -1,0 +1,1 @@
+<title>Tails</title><text>#REDIRECT [[tail]]</text>

@@ -1,0 +1,1 @@
+<title>Template:US state</title><text>#REDIRECT [[Template:Infobox U.S. state]]</text>

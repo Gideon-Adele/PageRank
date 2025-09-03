@@ -1,0 +1,1 @@
+<title>Continents</title><text>#REDIRECT [[Continent]] {{R from plural}}</text>

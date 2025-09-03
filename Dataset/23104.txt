@@ -1,0 +1,1 @@
+<title>Template:Yearcat</title><text>Articles and events specifically related to the year '''[[{{PAGENAME}}]]'''.<noinclude> [[Category:Chronology category templates]] </noinclude></text>

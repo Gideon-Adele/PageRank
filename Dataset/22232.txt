@@ -1,0 +1,1 @@
+<title>Template:NZL</title><text>{{flag|New Zealand}}<noinclude> {{flag template documentation|New Zealand|NZL|NZL|NZL}}  [[Category:New Zealand templates]] </noinclude></text>

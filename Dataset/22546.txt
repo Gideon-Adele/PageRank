@@ -1,0 +1,1 @@
+<title>Category:Algorithms</title><text>{{catmore|Algorithm}} {{Commonscat|Algorithms}}  [[Category:Theoretical computer science]]</text>

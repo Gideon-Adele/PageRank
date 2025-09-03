@@ -1,0 +1,1 @@
+<title>Languages</title><text>#REDIRECT [[Language]] {{R from plural}}</text>

@@ -1,0 +1,1 @@
+<title>Template:Dablink</title><text>#REDIRECT [[Template:Hatnote]]</text>

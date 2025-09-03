@@ -1,0 +1,1 @@
+<title>Category:Cats</title><text>This category and articles are about '''[[cat|domestic cats]]'''. For big cats and wild cats, see [[:Category:Felines]]. <!-- Taxo category note: level 7 category: subspecies - Felis silvestris catus-->  {{Commonscat|Felis silvestris catus}} {{Wikispecies|Felis silvestris catus}} [[Category:Felines]] [[Category:Pets]]</text>

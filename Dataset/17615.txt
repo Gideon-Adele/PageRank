@@ -1,0 +1,1 @@
+<title>Category:Coordinates templates</title><text>{{template category}} {{Commonscat|Geocoding templates}}  [[Category:Geography and place templates]]</text>

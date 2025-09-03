@@ -1,0 +1,1 @@
+<title>Template:Country data USA</title><text>#REDIRECT [[Template:Country data United States]]<noinclude> [[Category:Country data redirects|USA]]</noinclude></text>

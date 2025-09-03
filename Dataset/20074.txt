@@ -1,0 +1,1 @@
+<title>Companies</title><text>#REDIRECT [[Company]] {{R from plural}}</text>

@@ -1,0 +1,1 @@
+<title>Template:TTO</title><text>{{flag|Trinidad and Tobago}}<noinclude> {{flag template documentation|Trinidad and Tobago|TTO|TRI|TRI}} [[Category:Trinidad and Tobago templates]] </noinclude></text>

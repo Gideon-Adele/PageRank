@@ -1,0 +1,1 @@
+<title>Administer</title><text>#redirect [[Administrator]]</text>

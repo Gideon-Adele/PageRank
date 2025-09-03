@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-edittop</title><text>Add a "change" link for the first section of a page</text>

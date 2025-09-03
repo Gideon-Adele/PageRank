@@ -1,0 +1,1 @@
+<title>Category:Merge templates</title><text>{{template category}}  [[Category:Wikipedia maintenance templates]]</text>

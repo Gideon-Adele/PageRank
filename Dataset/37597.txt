@@ -1,0 +1,1 @@
+<title>Particle size</title><text>*[[Particle size (general)]] provides general definitions of the ''particle size'' [[:wikt:notion|notion]]. *[[Particle size (grain size)]] provides specific details for particle size of soils, powders, gravel, etc. *[[Particle size distribution]]  {{disambig}}</text>

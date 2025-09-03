@@ -1,0 +1,1 @@
+<title>Template:BRA</title><text>{{Flag|Brazil}}<noinclude> {{flag template documentation|Brazil|BRA|BRA|BRA}} [[Category:Brazil templates]] </noinclude></text>

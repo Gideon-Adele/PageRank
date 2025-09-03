@@ -1,0 +1,1 @@
+<title>Template:Lang-gr</title><text>#REDIRECT [[Template:lang-el]]</text>

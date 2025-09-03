@@ -1,0 +1,1 @@
+<title>Template:BEN</title><text>{{flag|Benin}}<noinclude> {{flag template documentation|Benin|BEN|BEN|BEN}} [[Category:Benin templates]] </noinclude></text>

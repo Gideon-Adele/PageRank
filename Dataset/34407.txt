@@ -1,0 +1,1 @@
+<title>Template:Chembox MeSHName</title><text>| [[Medical Subject Headings|MeSH]] | <span class="reflink plainlinksneverexpand">[//www.nlm.nih.gov/cgi/mesh/2007/MB_cgi?mode=&term={{{value}}} {{{value}}}]</span> |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

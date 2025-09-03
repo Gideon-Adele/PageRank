@@ -1,0 +1,1 @@
+<title>Template:DDR</title><text>{{flag|East Germany}}<noinclude> {{flag template documentation|East Germany|DDR||DDR}} [[Category:East Germany templates]] </noinclude></text>

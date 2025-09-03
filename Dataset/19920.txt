@@ -1,0 +1,1 @@
+<title>Category:Pages to merge</title><text>{{Wikipedia category|hidden=yes}} {{Empty category}} {{backlog|75}} To propose a merge of page content, add {{tlx|Merge}}, or {{tlx|Mergeto}} and {{tlx|Mergefrom}}, to the pages you want to merge.  [[Category:Wikipedia article cleanup|Merge]]</text>

@@ -1,0 +1,1 @@
+<title>Singleton</title><text>#REDIRECT[[Design pattern#Singleton]]</text>

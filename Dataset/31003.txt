@@ -1,0 +1,1 @@
+<title>Template:Death date and age</title><text><includeonly>{{{{{|safesubst:}}}#invoke:age|death_date_and_age}}</includeonly><noinclude>{{documentation}}</noinclude></text>

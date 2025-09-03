@@ -1,0 +1,1 @@
+<title>Template:Chembox Elements</title><text>{{#if:{{{molecular formula|}}}|  {{!}} {{longitem|[[Chemical formula]]}}  {{!}} {{{molecular formula|}}}  {{!}}- }} {{#if:{{{molecular mass|}}}|  {{!}} [[Molar mass]]  {{!}} {{{molecular mass|}}} {{{MolarMass_ref|}}}&#x20;{{{MolarMass_notes|}}}  {{!}}- }}<noinclude>{{documentation}}</noinclude></text>

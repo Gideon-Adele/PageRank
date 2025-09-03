@@ -1,0 +1,1 @@
+<title>Category:Roses</title><text>{{Taxobox | name = Roses | regnum = [[Plant]]ae | divisio = [[Flowering plant|Magnoliophyta]] | classis = [[Magnoliopsida]] | ordo = [[Rosales]] | familia = [[Rosaceae]] | genus = '''''Rosa''''' [[Carolus Linnaeus|L.]] }} {{catmore|rose}} {{Commonscat|Rosa}}  [[Category:Rosaceae]]</text>

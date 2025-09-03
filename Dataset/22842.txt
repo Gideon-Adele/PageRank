@@ -1,0 +1,1 @@
+<title>Template:Test3article</title><text>#redirect [[Template:Uw-test3]]</text>

@@ -1,0 +1,1 @@
+<title>Quantum Computation</title><text>#REDIRECT [[Quantum computer]]</text>

@@ -1,0 +1,1 @@
+<title>Template:Firestone</title><text>'''[[Firestone Tire and Rubber Company|<span style="padding:1px 4px; color:#FF0000; background-color:#FFFFFF; border: 1px solid #DEDFDE;">F</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

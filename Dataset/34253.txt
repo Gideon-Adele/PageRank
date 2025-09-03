@@ -1,0 +1,1 @@
+<title>Template:ROM</title><text>#redirect [[Template:ROU]] {{R from other name}}</text>

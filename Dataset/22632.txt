@@ -1,0 +1,1 @@
+<title>Template:Simple</title><text>#redirect [[Template:complex]]</text>

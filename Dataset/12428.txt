@@ -1,0 +1,1 @@
+<title>Cars</title><text>#REDIRECT [[Automobile]] {{R from plural}}</text>

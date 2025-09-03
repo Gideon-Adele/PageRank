@@ -1,0 +1,1 @@
+<title>Quad-core</title><text>#redirect [[Multi-core processor]]</text>

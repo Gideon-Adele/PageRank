@@ -1,0 +1,1 @@
+<title>Template:Country data Bouvet Island</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Bouvet Island | flag alias = Flag of Norway.svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} <noinclude> | redir1 = BVT </noinclude> }}</text>

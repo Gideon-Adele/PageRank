@@ -1,0 +1,1 @@
+<title>Template:RefTudgeVariety</title><text>{{cite book  | author = [[Colin Tudge]]  | year = [[2000]] | title = The Variety of Life | publisher = Oxford University Press | id = ISBN 0198604262  }}<noinclude>[[Category:Specific-source templates]]</noinclude></text>

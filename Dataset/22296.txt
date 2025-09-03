@@ -1,0 +1,1 @@
+<title>Template:SRB</title><text>{{flag|Serbia}}<noinclude> {{flag template documentation|Serbia|SRB|SRB|SRB}} [[Category:Serbia templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:DNB portal</title><text>[https://portal.d-nb.de/opac.htm?query=Woe%3D{{{1}}}&method=simpleSearch Works by and about {{PAGENAME}}] in the [[German National Library]] catalogue<noinclude> [[Category:External link templates|DNB]] [[Category:Book templates|DNB]]  </noinclude></text>

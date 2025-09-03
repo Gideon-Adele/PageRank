@@ -1,0 +1,1 @@
+<title>Near</title><text>#redirect [[position]]</text>

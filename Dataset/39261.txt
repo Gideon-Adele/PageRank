@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-section-interface-gadgets</title><text>Interface gadgets</text>

@@ -1,0 +1,1 @@
+<title>Template:TL</title><text>#REDIRECT [[Template:Template link]]  {{Redirect category shell|{{R from modification}}{{R from template shortcut}}}}</text>

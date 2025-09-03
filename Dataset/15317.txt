@@ -1,0 +1,1 @@
+<title>Category:Panthera</title><text>{{wikispecies|Panthera}}  These articles are about animals from the genus '''''[[Panthera]]''''' of the ''[[Felidae]]'' family.    <!-- Taxodata Phylum: Chordata Class: Mammalia Order: Carnivora Family: Felidae Subfamily: Pantherinae Genus: Panthera  --> {{Commonscat|Panthera}}  [[Category:Felines]]</text>

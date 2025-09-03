@@ -1,0 +1,1 @@
+<title>Template:Bioguide</title><text>''This article incorporates facts obtained from the [[public domain]] [[Biographical Directory of the United States Congress]]''.<noinclude>  ==Related pages==  * {{tl|CongBio}} * {{tl|CongBio2}} [[Category:Attribution templates|{{PAGENAME}}]] [[Category:Legislative branch of the United States government|{{PAGENAME}}]] </noinclude></text>

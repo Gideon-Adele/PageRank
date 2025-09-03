@@ -1,0 +1,1 @@
+<title>Horses</title><text>#REDIRECT [[Horse]] {{R from plural}}</text>

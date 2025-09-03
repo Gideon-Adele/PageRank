@@ -1,0 +1,1 @@
+<title>Template:ISR</title><text>{{flag|Israel}}<noinclude> [[Category:Flag templates]] [[Category:Israel templates]] </noinclude></text>

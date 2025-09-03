@@ -1,0 +1,1 @@
+<title>Template:IPA-en</title><text><onlyinclude><small>{{#switch: {{{2}}}|IPA=IPA:&nbsp;|lang=English:&nbsp;|pron=pronounced&nbsp;|uk|UK=UK:&nbsp;|us|US=US:&nbsp;|local=locally&nbsp;|=|English pronunciation:&#32;}}</small>{{nowrap|{{IPA|[[Help:IPA/English|/{{{1}}}/]]}}}}{{#if:{{{3|}}}|{{IPA audio link|{{{3}}} }} }}</onlyinclude> {{documentation}}</text>

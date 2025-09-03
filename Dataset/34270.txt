@@ -1,0 +1,1 @@
+<title>Template:Flagiconb</title><text>{{country data {{{1}}} | country flagicon2 | variant = {{{variant|{{{2|}}}}}} | size = {{{size|}}} }}<noinclude>{{template doc}}</noinclude></text>

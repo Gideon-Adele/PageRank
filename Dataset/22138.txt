@@ -1,0 +1,1 @@
+<title>Template:GAB</title><text>{{flag|Gabon}}<noinclude> {{flag template documentation|Gabon|GAB|GAB|GAB}} [[Category:Gabon templates]] </noinclude></text>

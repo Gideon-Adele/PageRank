@@ -1,0 +1,1 @@
+<title>Template:Coord/display/inline</title><text>{{{1}}}<noinclude>{{template doc|Template:Coord/sub doc}}[[Category:Coord template]]</noinclude></text>

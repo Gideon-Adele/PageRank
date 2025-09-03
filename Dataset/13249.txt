@@ -1,0 +1,1 @@
+<title>Hats</title><text>#REDIRECT [[Hat]] {{R from plural}}</text>

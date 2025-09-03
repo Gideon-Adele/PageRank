@@ -1,0 +1,1 @@
+<title>Template:FRO</title><text>{{flag|Faroe Islands}}<noinclude> {{flag template documentation|Faroe Islands|FRO||FRO}} [[Category:Faroe Islands templates]] </noinclude></text>

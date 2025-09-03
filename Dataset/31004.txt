@@ -1,0 +1,1 @@
+<title>Template:Age at date</title><text>#redirect [[Template:Age]]</text>

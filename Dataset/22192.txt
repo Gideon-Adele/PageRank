@@ -1,0 +1,1 @@
+<title>Template:MRT</title><text>{{flag|Mauritania}}<noinclude> [[Category:Flag templates]] [[Category:Mauritania templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Sermons</title><text>#redirect [[Sermon]]</text>

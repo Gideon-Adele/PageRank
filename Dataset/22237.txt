@@ -1,0 +1,1 @@
+<title>Template:PHL</title><text>{{flag|Philippines}}<noinclude> {{flag template documentation|Philippines|PHL|PHI|PHI}} [[Category:Philippines templates]] </noinclude></text>

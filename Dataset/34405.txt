@@ -1,0 +1,1 @@
+<title>Template:Chembox CASNo</title><text>{{#if:{{{data|}}}|  {{!}} {{longitem|[[CAS Registry Number|CAS Number]]}} {{!}} {{{data|}}}  {{!}}- }}<!--  --><noinclude>{{documentation}}</noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:0expr</title><text><includeonly>{{#if:{{{1|}}}|{{{{{subst|}}}#ifexpr: 0 <= ({{#expr:{{{1}}}+0}}) and ({{#expr:{{{1}}}+0}}) < 10|0}}{{{{{subst|}}}#expr:{{{1}}}}}}}</includeonly><noinclude> {{0expr/doc}} </noinclude></text>

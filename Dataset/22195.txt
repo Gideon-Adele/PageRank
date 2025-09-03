@@ -1,0 +1,1 @@
+<title>Template:MYS</title><text>{{flag|Malaysia}}<noinclude> {{flag template documentation|Malaysia|MYS|MAS|MAS}}  [[Category:Malaysia templates]] </noinclude></text>

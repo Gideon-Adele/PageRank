@@ -1,0 +1,1 @@
+<title>Unlucky</title><text>#redirect [[luck]]</text>

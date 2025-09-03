@@ -1,0 +1,1 @@
+<title>Template:CIV</title><text>{{flag|Ivory Coast}}<noinclude> {{flag template documentation|Ivory Coast|CIV|CIV|CIV}} [[Category:Ivory Coast templates]] </noinclude></text>

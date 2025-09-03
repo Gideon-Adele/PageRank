@@ -1,0 +1,1 @@
+<title>Category:Linux</title><text>When most people talk about Linux, they not only mean "Linux" as a "distribution" or the kernel (a core of Linux). There are many things relating to it. {{Commonscat|Linux}}  [[Category:Operating systems]]</text>

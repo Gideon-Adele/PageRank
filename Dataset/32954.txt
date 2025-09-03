@@ -1,0 +1,1 @@
+<title>Tangent</title><text>The word ''tangent'' can mean different things:  *[[trigonometric function|tangent]], a trigonometric function *[[tangent (geometry)|tangent]], a line which ''touches'' a [[curve]].  {{disambig}}</text>

@@ -1,0 +1,1 @@
+<title>Template:Coord/dec2dms/d</title><text>{{#expr:{{{1}}} round 0}}<noinclude>[[Category:Coord template]]</noinclude></text>

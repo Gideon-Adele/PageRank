@@ -1,0 +1,1 @@
+<title>Template:Test2a</title><text>#REDIRECT [[Template:Uw-delete2]]</text>

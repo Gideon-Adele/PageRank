@@ -1,0 +1,1 @@
+<title>Template:Babel</title><text>{{#invoke:Babel|main}}<noinclude> {{documentation}} <!-- Add categories and interwikis to the /doc subpage, not here! --> </noinclude></text>

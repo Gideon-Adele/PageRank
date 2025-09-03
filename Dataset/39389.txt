@@ -1,0 +1,1 @@
+<title>Template:Toyo</title><text>'''[[Toyo Tire & Rubber Company|<span style="padding:1px 4px; color:#FFFFFF; background-color:#3399FF;">T</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

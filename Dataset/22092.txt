@@ -1,0 +1,1 @@
+<title>Template:CYP</title><text>{{flag|Cyprus}}<noinclude> {{flag template documentation|Cyprus|CYP|CYP|CYP}} [[Category:Cyprus templates]] </noinclude></text>

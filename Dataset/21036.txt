@@ -1,0 +1,1 @@
+<title>MediaWiki:Categorytree-parents</title><text>Subcategory of</text>

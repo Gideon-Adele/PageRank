@@ -1,0 +1,1 @@
+<title>MediaWiki:Watchlistedit-numitems</title><text>Your watchlist has {{PLURAL:$1|1 title|$1 titles}} (not counting talk pages)</text>

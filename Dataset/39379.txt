@@ -1,0 +1,1 @@
+<title>Template:Goodyear</title><text>'''[[Goodyear Tire and Rubber Company|<span style="padding:1px 3px; color:white; background-color:#af7817;">G</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

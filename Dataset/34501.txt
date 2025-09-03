@@ -1,0 +1,1 @@
+<title>Category:Conversion templates</title><text>{{template category}} [[Category:Mathematical templates]]</text>

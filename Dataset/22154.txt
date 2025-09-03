@@ -1,0 +1,1 @@
+<title>Template:IRL</title><text>{{flag|Ireland}}<noinclude> {{flag template documentation|Ireland|IRL|IRL|IRL}} [[Category:Republic of Ireland templates]] </noinclude></text>

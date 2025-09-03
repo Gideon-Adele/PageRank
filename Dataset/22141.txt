@@ -1,0 +1,1 @@
+<title>Template:GEO</title><text>{{flag|Georgia}}<noinclude> [[Category:Flag templates]] [[Category:Georgia (country) templates]] </noinclude></text>

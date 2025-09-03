@@ -1,0 +1,1 @@
+<title>Template:Country data Brandenburg</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Brandenburg | flag alias = Flag of Brandenburg.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

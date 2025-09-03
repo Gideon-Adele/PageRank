@@ -1,0 +1,1 @@
+<title>Template:ALB</title><text>{{flag|Albania}}<noinclude> {{flag template documentation|Albania|ALB|ALB|ALB}} [[Category:Albania templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:German politics/party colours/CSU</title><text>bgcolor="#6699FF"<noinclude> [[Category:Germany political party colour templates]] </noinclude></text>

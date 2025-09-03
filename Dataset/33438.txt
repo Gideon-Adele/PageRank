@@ -1,0 +1,1 @@
+<title>Template:MedalWorldChampionships</title><text><noinclude>{| class="infobox" style="width: 25em; font-size: 95%;" </noinclude> |- ! colspan="3" style="text-align:center;vertical-align:middle;background-color:#cccccc;" | World Championships<noinclude> |} {{documentation|Template:Medal templates documentation}}  [[Category:Sports medal templates]] </noinclude></text>

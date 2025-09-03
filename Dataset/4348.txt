@@ -1,0 +1,1 @@
+<title>Books</title><text>#REDIRECT [[Book]] {{R from plural}}</text>

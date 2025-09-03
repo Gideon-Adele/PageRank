@@ -1,0 +1,1 @@
+<title>Template:Mathematical notation</title><text>{| class="infobox" width="150" style="text-align:center" |- | {{{logo}}} |- | [[Prefix notation]] |- | [[Infix notation]]  |- | [[Postfix notation]]  |}<noinclude> [[Category:Mathematics navigational boxes]] [[Category:Mathematical notation|]] </noinclude></text>

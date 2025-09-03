@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-section-browsing-gadgets</title><text>Browsing gadgets</text>

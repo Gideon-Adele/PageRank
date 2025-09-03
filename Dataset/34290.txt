@@ -1,0 +1,1 @@
+<title>Template:LTU</title><text>{{flag|Lithuania}}<noinclude> [[Category:Flag templates]] [[Category:Lithuania templates]] </noinclude></text>

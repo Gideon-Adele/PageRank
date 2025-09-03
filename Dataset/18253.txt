@@ -1,0 +1,1 @@
+<title>Template:Unsigned2</title><text>''<small>This unsigned comment was added by</small>''<small> [[User:{{{2}}}|{{{2}}}]] ([[User talk:{{{2}}}|talk]]  [[Special:Contributions/{{{2}}}|changes]]) {{{1}}}  (UTC{{{3|}}})</small><noinclude> {{documentation}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Bb</title><text><big>'''{{{1}}}'''</big><noinclude><br> ---- This template, {{PAGENAME}}, or {{bb|b}}ig {{bb|b}}old, is a shorthand notation to make the passed parameter text both <big>big</big> and '''bold'''.  It is most useful when defining an acronym. ---- [[Category:Wikipedia formatting and function templates|{{PAGENAME}}]]</noinclude></text>

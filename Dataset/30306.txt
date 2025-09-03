@@ -1,0 +1,1 @@
+<title>Lambda calaculus</title><text>#REDIRECT [[Lambda calculus]]</text>

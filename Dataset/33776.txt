@@ -1,0 +1,1 @@
+<title>Template:Nobots</title><text>#REDIRECT [[Template:Bots]]</text>

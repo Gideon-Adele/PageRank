@@ -1,0 +1,1 @@
+<title>Template:FishBase order</title><text>[http://www.fishbase.org/Summary/OrdersSummary.cfm?order={{{order}}} "{{{order}}}"]. ''[[FishBase]].'' Ed. Ranier Froese and Daniel Pauly. {{{month}}} {{{year}}} version. N.p.: FishBase, {{{year}}}.<noinclude> [[Category:External link templates]] [[Category:Taxonomy templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Category:Wikipedia maintenance templates</title><text>{{template category}} {{Commonscat|Maintenance templates}}  [[Category:Wikipedia maintenance|Templates]] [[Category:Wikipedia templates|Maintenance]]</text>

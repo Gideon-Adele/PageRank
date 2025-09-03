@@ -1,0 +1,1 @@
+<title>Template:SYR</title><text>{{flag|Syria}}<noinclude> {{flag template documentation|Syria|SYR|SYR|SYR}} [[Category:Syria templates]] </noinclude></text>

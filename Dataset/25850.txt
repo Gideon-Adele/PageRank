@@ -1,0 +1,1 @@
+<title>MediaWiki:Mypreferences</title><text>My settings</text>

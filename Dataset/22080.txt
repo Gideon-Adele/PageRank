@@ -1,0 +1,1 @@
+<title>Template:CYM</title><text>{{flag|Cayman Islands}}<noinclude> {{flag template documentation|Cayman Islands|CYM|CAY|CAY}} [[Category:Cayman Islands templates]] </noinclude></text>

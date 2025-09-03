@@ -1,0 +1,1 @@
+<title>Template:Mainarticle</title><text>#redirect [[Template:Main]]</text>

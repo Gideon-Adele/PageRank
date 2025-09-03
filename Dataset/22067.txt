@@ -1,0 +1,1 @@
+<title>Template:BRB</title><text>{{flag|Barbados}}<noinclude> {{flag template documentation|Barbados|BRB|BAR|BRB}} [[Category:Barbados templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:GHA</title><text>{{flag|Ghana}}<noinclude> [[Category:Flag templates|{{PAGENAME}}]]  [[Category:Ghana templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:PAN</title><text>{{flag|Panama}}<noinclude> {{flag template documentation|Panama|PAN|PAN|PAN}} [[Category:Panama templates]] </noinclude></text>

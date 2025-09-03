@@ -1,0 +1,1 @@
+<title>Template:GRC</title><text>{{flag|Greece}}<noinclude> [[Category:Flag templates]]  [[Category:Greece templates]] </noinclude></text>

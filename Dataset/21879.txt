@@ -1,0 +1,1 @@
+<title>Template:AND</title><text>{{flag|Andorra}}<noinclude> {{flag template documentation|Andorra|AND|AND|AND}} [[Category:Andorra templates]] </noinclude></text>

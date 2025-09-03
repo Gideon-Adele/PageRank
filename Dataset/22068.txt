@@ -1,0 +1,1 @@
+<title>Template:BDI</title><text>{{flag|Burundi}}<noinclude> {{flag template documentation|Burundi|BDI|BDI|BDI}} [[Category:Burundi templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:UKR</title><text>{{flag|Ukraine}}<noinclude> {{flag template documentation|Ukraine|UKR|UKR|UKR}} [[Category:Ukraine templates]] </noinclude></text>

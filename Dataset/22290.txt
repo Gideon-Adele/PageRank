@@ -1,0 +1,1 @@
+<title>Template:SIN</title><text>{{flag|Singapore}} <noinclude> {{flag template documentation|Singapore|SIN|SIN|SIN}} [[Category:Flag templates]] [[Category:Singapore templates]] </noinclude></text>

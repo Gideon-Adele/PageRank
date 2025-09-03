@@ -1,0 +1,1 @@
+<title>MediaWiki:Movepage-moved</title><text><big>"$1" has been moved to "$2".</big><br> <br> '''Please check [[Special:Whatlinkshere/$3|links to the old name]] to make sure that no pages redirect to it. Any redirects should link to the new page name.'''</text>

@@ -1,0 +1,1 @@
+<title>Template:ROU</title><text>{{flag|Romania}}<noinclude> {{flag template documentation|Romania|ROU|ROU|ROU}}  [[Category:Romania templates]] </noinclude></text>

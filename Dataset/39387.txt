@@ -1,0 +1,1 @@
+<title>Template:Hankook</title><text>'''[[Hankook Tire|<span style="padding:1px 4px; color:#FF9933; background-color:#000000;">H</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

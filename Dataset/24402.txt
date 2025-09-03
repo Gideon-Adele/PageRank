@@ -1,0 +1,1 @@
+<title>Category:Molluscs</title><text>{{Taxobox | color = rgb(220,220,183) | name = Molluscs | regnum = [[:category:Animals|Animalia]] | phylum = '''Mollusca'''}}  {{catmore|Mollusc}} {{Commonscat|Mollusca}}  [[Category:Invertebrates]] [[Category:Animal phyla]]</text>

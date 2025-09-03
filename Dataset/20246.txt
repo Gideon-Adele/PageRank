@@ -1,0 +1,1 @@
+<title>Category:3rd millennium</title><text>{{cat main}} {| class="infobox" cellpadding=0 | align="center" | <small>'''[[Millennium]] categories'''</small> |- | align="center" | [[:Category:2nd millennium|2nd millennium]] - '''3rd millennium''' - [[:Category:4th millennium|4th millennium]] |} {{Commonscat|3rd millennium}}  [[Category:Millennia|003]]</text>

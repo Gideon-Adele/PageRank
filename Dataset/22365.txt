@@ -1,0 +1,1 @@
+<title>Template:URY</title><text>{{flag|Uruguay}}<noinclude> {{flag template documentation|Uruguay|URY|URU|URU}} [[Category:Uruguay templates]] </noinclude></text>

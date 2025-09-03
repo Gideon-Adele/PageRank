@@ -1,0 +1,1 @@
+<title>Template:BLR</title><text>{{flag|Belarus}}<noinclude> {{flag template documentation|Belarus|BLR|BLR|BLR}} [[Category:Belarus templates]] </noinclude></text>

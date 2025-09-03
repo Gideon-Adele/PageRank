@@ -1,0 +1,1 @@
+<title>Template:Country data Maine</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Maine | flag alias = Flag of Maine.svg | flag alias-naval= Ensign of Maine.svg | size = {{{size|}}} | name = {{{name|}}} | variant = {{{variant|}}} }}</text>

@@ -1,0 +1,1 @@
+<title>Template:MCO</title><text>{{flag|Monaco}}<noinclude> [[Category:Flag templates]] [[Category:Monaco templates]] </noinclude></text>

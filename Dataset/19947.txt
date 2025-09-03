@@ -1,0 +1,1 @@
+<title>Category:Crustaceans</title><text>{{Taxobox | color = rgb(220,220,183) | name = Crustaceans | regnum = [[:category:Animals|Animal]]ia | phylum = [[:Category:Arthropods|Arthropod]]a | subphylum = '''Crustacea''' }} {{catmore|Crustacean}} {{Commonscat|Crustacea}}  [[Category:Arthropods]]</text>

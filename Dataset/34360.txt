@@ -1,0 +1,1 @@
+<title>Template:URS</title><text>{{flag|Soviet Union}}<noinclude> {{flag template documentation|Soviet Union||URS|URS}} [[Category:Soviet Union templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country data New Jersey</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = New Jersey | flag alias = Flag of New Jersey.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

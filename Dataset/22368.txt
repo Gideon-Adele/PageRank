@@ -1,0 +1,1 @@
+<title>Template:VEN</title><text>{{flag|Venezuela}}<noinclude> {{flag template documentation|Venezuela|VEN|VEN|VEN}} [[Category:Venezuela templates]] </noinclude></text>

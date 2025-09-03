@@ -1,0 +1,1 @@
+<title>Template:Subst notice</title><text>#REDIRECT [[Template:Subst only]]</text>

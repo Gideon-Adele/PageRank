@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-Navigation popups</title><text>[[:en:Wikipedia:Tools/Navigation popups|Navigation popups (deprecated)]]</text>

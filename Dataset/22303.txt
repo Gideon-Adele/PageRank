@@ -1,0 +1,1 @@
+<title>Template:CHE</title><text>{{flag|Switzerland}}<noinclude> {{flag template documentation|Switzerland|CHE|SUI|SUI}} [[Category:Switzerland templates]] </noinclude></text>

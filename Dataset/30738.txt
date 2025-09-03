@@ -1,0 +1,1 @@
+<title>Template:Zero</title><text>{{#ifeq:{{{1|-0}}}|0|0|{{{1|-0}}}}}<noinclude> [[Category:Templates using ParserFunctions|Zero]] [[Category:Mathematical function templates|Zero]] </noinclude></text>

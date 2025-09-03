@@ -1,0 +1,1 @@
+<title>Template:LUX</title><text>{{flag|Luxembourg}}<noinclude> {{flag template documentation|Luxembourg|LUX|LUX|}} [[Category:Luxembourg templates]] </noinclude></text>

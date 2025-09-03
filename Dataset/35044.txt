@@ -1,0 +1,1 @@
+<title>Template:Country data EU</title><text>#REDIRECT [[Template:Country data European Union]]<noinclude>[[Category: Country data redirects|EU]]</noinclude></text>

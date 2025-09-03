@@ -1,0 +1,1 @@
+<title>Template:Wikispecies</title><text>{{sister|project=species |text=[[Wikispecies]] has information on: '''''{{sec link auto|Wikispecies|{{{1|Special:Search/{{PAGENAME}}}}}|{{{2|{{{1|{{PAGENAME}}}}}}}}}}'''''. }}<noinclude> {{documentation}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Category:Country data templates</title><text>{{template category}} Flag data for [[country|countries]]. {{CatAZ}}  [[Category:Flag templates]]</text>

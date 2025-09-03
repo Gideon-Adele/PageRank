@@ -1,0 +1,1 @@
+<title>Local language</title><text>#Redirect [[Language]]</text>

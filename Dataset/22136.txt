@@ -1,0 +1,1 @@
+<title>Template:FRA</title><text>{{Flag|France}}<noinclude> {{flag template documentation|France|FRA|FRA|FRA}} [[Category:France templates]] </noinclude></text>

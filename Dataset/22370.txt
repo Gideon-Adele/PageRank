@@ -1,0 +1,1 @@
+<title>Template:VIN</title><text>#REDIRECT [[Template:VCT]]</text>

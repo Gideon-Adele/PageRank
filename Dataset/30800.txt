@@ -1,0 +1,1 @@
+<title>Template:Quote</title><text>#REDIRECT [[Template:Blockquote]]  {{Redirect category shell| {{R from move}} }}</text>

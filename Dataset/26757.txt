@@ -1,0 +1,1 @@
+<title>Template:De icon</title><text>{{in lang|de}}<!--German--><noinclude> {{Documentation}} </noinclude></text>

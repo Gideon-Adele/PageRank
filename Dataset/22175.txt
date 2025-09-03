@@ -1,0 +1,1 @@
+<title>Template:KOR</title><text>{{flag|South Korea}}<noinclude> [[Category:Flag templates|{{PAGENAME}}]]  [[Category:South Korea templates]] </noinclude></text>

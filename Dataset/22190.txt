@@ -1,0 +1,1 @@
+<title>Template:MNP</title><text>{{flag|Northern Mariana Islands}}<noinclude> [[Category:Flag templates]] [[Category:Northern Mariana Islands templates]] </noinclude></text>

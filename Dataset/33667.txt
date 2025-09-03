@@ -1,0 +1,1 @@
+<title>Template:BGD</title><text>{{flag|Bangladesh}}<noinclude> {{flag template documentation|Bangladesh|BGD|BAN|BAN}} [[Category:Bangladesh templates]] </noinclude></text>

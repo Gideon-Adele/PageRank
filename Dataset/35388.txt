@@ -1,0 +1,1 @@
+<title>Template:Country data Ceuta</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Ceuta | flag alias = Flag Ceuta.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

@@ -1,0 +1,1 @@
+<title>Template:LCA</title><text>{{flag|Saint Lucia}}<noinclude> [[Category:Flag templates]] [[Category:Saint Lucia templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Shortcut</title><text><includeonly>{{#invoke:Shortcut|main}}</includeonly><noinclude> {{documentation}} <!-- Categories go on the /doc subpage, and interwikis go on Wikidata. --> </noinclude></text>

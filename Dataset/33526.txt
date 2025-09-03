@@ -1,0 +1,1 @@
+<title>Template:Col-begin/doc</title><text>{{Documentation subpage}} <!-- EDIT TEMPLATE DOCUMENTATION BELOW THIS LINE -->  {{column templates}}  <includeonly> <!-- ADD CATEGORIES BELOW THIS LINE --> [[Category:Table and column templates]] </includeonly></text>

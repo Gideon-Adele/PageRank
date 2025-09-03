@@ -1,0 +1,1 @@
+<title>Template:TOCright</title><text>#REDIRECT [[Template:TOC right]]  {{Redirect category shell| {{R from move}} {{R from modification}} {{R from template shortcut}} }}</text>

@@ -1,0 +1,1 @@
+<title>Template:Sgn</title><text><includeonly>{{#if:{{{1|}}}|{{#ifexpr:({{{1}}})>0|1|{{#ifexpr:({{{1}}})=0|0|-1}}}}}}</includeonly><noinclude>{{template doc}}</noinclude></text>

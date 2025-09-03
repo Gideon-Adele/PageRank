@@ -1,0 +1,1 @@
+<title>Template:NIG</title><text>#REDIRECT [[Template:NER]]</text>

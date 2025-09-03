@@ -1,0 +1,1 @@
+<title>Category:Bivalves</title><text>{{Taxobox | name = Bivalves |color= rgb(220,220,183) | regnum = [[:category:Animals|Animal]]ia | phylum = [[:category:Molluscs|Mollusca]] | classis = '''Bivalvia''' }} {{catmore|Bivalve}} {{Commonscat|Bivalvia}}  [[Category:Molluscs]]</text>

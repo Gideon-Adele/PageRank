@@ -1,0 +1,1 @@
+<title>Template:Tv-stub</title><text>{{stub-template | image      = HD Television.svg | image_size = 30px | image_alt  =  | category   = Television stubs | subject    = television }}<noinclude> [[Category:Templates with categories]] [[Category:Exclude in print]]  </noinclude></text>

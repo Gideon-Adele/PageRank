@@ -1,0 +1,1 @@
+<title>Category:Disputed policies</title><text>{{wikipedia category}} {{empty category}} This category is for policies that are disputed.  This means that people do not agree about them.  This category may also include some guidelines.  It is a subcategory of [[:Category:Wikipedia policies|Wikipedia policies]].  [[Category:Wikipedia policies]]</text>

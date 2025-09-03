@@ -1,0 +1,1 @@
+<title>Diseases</title><text>#REDIRECT [[Disease]] {{R from plural}}</text>

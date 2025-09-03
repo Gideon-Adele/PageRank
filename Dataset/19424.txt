@@ -1,0 +1,1 @@
+<title>Template:The Beatles</title><text>{{Template group |title = The Beatles |list = {{The Beatles main}} {{The Beatles albums}} {{The Beatles singles}} }}<noinclude> [[Category:Musical entertainers navigational boxes]] [[Category:The Beatles templates]] </noinclude></text>

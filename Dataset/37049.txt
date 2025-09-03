@@ -1,0 +1,1 @@
+<title>Template:Lang-pt</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=pt }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Italic multilingual support templates|{{PAGENAME}}]] </noinclude></text>

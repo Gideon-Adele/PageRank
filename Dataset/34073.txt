@@ -1,0 +1,1 @@
+<title>Template:Col-2</title><text>{{col-break|width=50%|align={{{align|left}}}|valign={{{valign|top}}}}}<noinclude> {{documentation}} </noinclude></text>

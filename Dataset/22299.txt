@@ -1,0 +1,1 @@
+<title>Template:SVK</title><text>{{flag|Slovakia}}<noinclude> {{flag template documentation|Slovakia|SVK|SVK|SVK}} [[Category:Slovakia templates]] </noinclude></text>

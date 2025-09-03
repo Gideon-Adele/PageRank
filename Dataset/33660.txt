@@ -1,0 +1,1 @@
+<title>Template:AFG</title><text>{{flag|Afghanistan}}<noinclude> {{flag template documentation|Afghanistan|AFG|AFG|AFG}} [[Category:Afghanistan templates]] </noinclude></text>

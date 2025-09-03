@@ -1,0 +1,1 @@
+<title>Template:IND</title><text>{{flag|India}}<noinclude> {{flag template documentation|India|IND|IND|IND}}  [[Category:India templates]] </noinclude></text>

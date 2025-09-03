@@ -1,0 +1,1 @@
+<title>Template:MLT</title><text>{{flag|Malta}}<noinclude> [[Category:Flag templates]] [[Category:Malta templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:ARG</title><text>{{flag|Argentina}}<noinclude> {{flag template documentation|Argentina|ARG|ARG|ARG}} [[Category:Argentina templates]] </noinclude></text>

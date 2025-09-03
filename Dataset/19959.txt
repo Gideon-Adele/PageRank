@@ -1,0 +1,1 @@
+<title>Template:Done</title><text>[[File:Yes check.svg|18px|link=|alt=]]&nbsp;'''{{{1|Done}}}'''{{{{{|safesubst:}}}#if:{{{note|{{{reason|}}}}}}|<nowiki />: {{{note|{{{reason}}}}}}}}<!--template:done--><noinclude> {{documentation}} </noinclude></text>

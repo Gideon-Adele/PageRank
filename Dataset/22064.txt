@@ -1,0 +1,1 @@
+<title>Template:AUS</title><text>{{flag|Australia}}<noinclude> {{flag template documentation|Australia|AUS|AUS|AUS}} [[Category:Australia templates]] </noinclude></text>

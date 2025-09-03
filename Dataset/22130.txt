@@ -1,0 +1,1 @@
+<title>Template:ECU</title><text>{{flag|Ecuador}}<noinclude> {{flag template documentation|Ecuador|ECU|ECU|ECU}} [[Category:Ecuador templates]] </noinclude></text>

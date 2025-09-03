@@ -1,0 +1,1 @@
+<title>Template:Country data Washington</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Washington | flag alias = Flag of Washington.svg | size = {{{size|}}} | name = {{{name|}}} <noinclude> | related1 = Washington, D.C. </noinclude> }}</text>

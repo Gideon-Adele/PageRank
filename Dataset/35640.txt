@@ -1,0 +1,1 @@
+<title>Template:Country data Nicaragua</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Nicaragua | flag alias = Flag of Nicaragua.svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} <noinclude> | redir1 = NIC | redir2 = NCA </noinclude> }}<noinclude> [[Category:Nicaragua templates]] </noinclude></text>

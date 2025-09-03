@@ -1,0 +1,1 @@
+<title>Template:Coor title dm</title><text><span id="coordinates" class="plainlinksneverexpand">[[Geographic coordinate system|Coordinates]]: {{coor dm|{{{1}}}|{{{2}}}|{{{3}}}|{{{4}}}|{{{5}}}|{{{6}}}|{{{7}}}}}</span><noinclude> {{{{FULLPAGENAME}}/doc}} <!-- Add cats and interwikis to the /doc subpage, not here! --> </noinclude></text>

@@ -1,0 +1,1 @@
+<title>GPL</title><text>#redirect [[GNU General Public License]]</text>

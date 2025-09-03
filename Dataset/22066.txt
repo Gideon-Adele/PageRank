@@ -1,0 +1,1 @@
+<title>Template:BAH</title><text>{{flag|Bahamas}}<noinclude> {{flag template documentation|Bahamas|BHS|BAH|BAH}} [[Category:Bahamas templates]] </noinclude></text>

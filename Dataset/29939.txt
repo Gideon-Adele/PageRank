@@ -1,0 +1,1 @@
+<title>Template:KMT</title><text>{{KMT/logo}} [[Kuomintang]]<noinclude> {{documentation}} </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:SOM</title><text>{{flag|Somalia}}<noinclude> {{flag template documentation|Somalia|SOM|SOM|SOM}} [[Category:Somalia templates]] </noinclude></text>

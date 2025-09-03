@@ -1,0 +1,1 @@
+<title>Template:Country data Saarland</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Saarland | flag alias = Flag of Saarland.svg | size = {{{size|}}} | name = {{{name|}}} <noinclude> | related1 = Saar </noinclude> }}</text>

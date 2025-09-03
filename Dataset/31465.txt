@@ -1,0 +1,1 @@
+<title>Template:Tim</title><text>[[m:Template:{{{1|{{PAGENAME}}}}}]]&nbsp;{{smaller|([[m:Special:Whatlinkshere/Template:{{{1|{{PAGENAME}}}}}|backlinks]] [{{fullurl:m:Template:{{{1|{{PAGENAME}}}}}|action=edit}} edit])}}<noinclude>{{Documentation}}</noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Lang-nl</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=nl }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Germanic multilingual support templates]] </noinclude></text>

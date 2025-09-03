@@ -1,0 +1,1 @@
+<title>Template:WAL</title><text>{{flag|Wales}}<noinclude> [[Category:Flag templates|{{PAGENAME}}]] [[Category:Wales templates]] </noinclude></text>

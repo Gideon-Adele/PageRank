@@ -1,0 +1,1 @@
+<title>Java Embedding Plugin</title><text>{{Orphan|date=May 2009}}  '''Java Embedding Plugin''' (JEP) allows [[Java (programming language)|Java]] on [[Mac OS X]] with browsers that are not [[Safari (web browser)|Safari]].  {{Tech-stub}}  ==Other websites== * [http://javaplugin.sourceforge.net http://javaplugin.sourceforge.net]  [[Category:Web browsers]]</text>

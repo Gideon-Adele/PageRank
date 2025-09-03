@@ -1,0 +1,1 @@
+<title>Template:BIR</title><text>{{flag|Burma}}<noinclude> {{flag template documentation|Burma||BIR|}} [[Category:Myanmar templates]] </noinclude></text>

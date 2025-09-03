@@ -1,0 +1,1 @@
+<title>Template:People</title><text>[http://www.people.com/people/{{lc:{{{1|{{PAGENAMEE}}}}}}} {{{2|{{{1|{{PAGENAME}}}}}}}}] at [[People.com]]<noinclude>  [[Category:Specific-source templates]] </noinclude></text>

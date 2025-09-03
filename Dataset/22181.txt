@@ -1,0 +1,1 @@
+<title>Template:LVA</title><text>{{flag|Latvia}}<noinclude> {{flag template documentation|Latvia|LVA|LAT|LVA}} [[Category:Latvia templates]] </noinclude></text>

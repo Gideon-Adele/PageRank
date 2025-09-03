@@ -1,0 +1,1 @@
+<title>Template:TUR</title><text>{{flag|Turkey}}<noinclude> [[Category:Flag templates]] [[Category:Turkey templates]] </noinclude></text>

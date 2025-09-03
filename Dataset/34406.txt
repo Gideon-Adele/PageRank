@@ -1,0 +1,1 @@
+<title>Template:Chembox PubChem</title><text>| [[PubChem]] | <span class="reflink plainlinksneverexpand">[https://pubchem.ncbi.nlm.nih.gov/summary/summary.cgi?cid={{{value}}} {{{value}}}]</span> |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Documentation/docname</title><text>{{#switch: {{SUBPAGENAME}}   |sandbox|testcases={{ #rel2abs: ../doc }}   |#default={{SUBJECTPAGENAME}}/doc }}<noinclude> [[Category:Template documentation]] </noinclude></text>

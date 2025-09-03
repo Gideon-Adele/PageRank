@@ -1,0 +1,1 @@
+<title>Corporate network</title><text>A '''corporate network''' is a group of [[computer]]s, [[connection|connected]] together in a building or in a particular area, which are all owned by the same [[company or institutions]].   {{tech-stub}}  [[Category:Computer networking]]</text>

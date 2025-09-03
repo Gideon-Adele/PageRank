@@ -1,0 +1,1 @@
+<title>Template:Tlx</title><text>#REDIRECT [[Template:Template link expanded]]  {{Redirect category shell| {{R from move}} }}</text>

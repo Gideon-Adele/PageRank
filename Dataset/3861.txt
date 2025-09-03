@@ -1,0 +1,1 @@
+<title>Template:User de-1</title><text>{{userbox-level | level   = 1 | id      = [[German language|de]] | info    = Dieser Benutzer hat '''[[:Category:User de-1|grundlegende]] [[:Category:User de|Deutschkenntnisse]]'''. | nocat   = {{{nocat|}}} | usercategory  = User de | usercategory2 = User de-1 }}<noinclude> [[Category:Language userbox templates|d]] </noinclude></text>

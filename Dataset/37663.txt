@@ -1,0 +1,1 @@
+<title>Template:Okina</title><text><span class="unicode">&#x02BB;</span><noinclude> {{documentation}} </noinclude></text>

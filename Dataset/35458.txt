@@ -1,0 +1,1 @@
+<title>Template:Coor URL</title><text>http://tools.wmflabs.org/geohack/geohack.php?pagename={{FULLPAGENAMEE}}&params=<noinclude> {{documentation}} <!-- Add cats to the /doc subpage, not here! --> </noinclude></text>

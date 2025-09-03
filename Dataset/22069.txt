@@ -1,0 +1,1 @@
+<title>Template:BEL</title><text>{{flag|Belgium}}<noinclude> {{flag template documentation|Belgium|BEL|BEL|BEL}} [[Category:Belgium templates]] </noinclude></text>

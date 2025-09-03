@@ -1,0 +1,1 @@
+<title>Template:Cycling pw no race</title><text><noinclude> {{Cycling pw start}}</noinclude> |- |<font color=gray>{{{year}}}</font> |colspan="2"|<font color=gray>'''No race'''</font> | |<noinclude> {{Cycling pw end}} [[Category:Cycling templates|{{PAGENAME}}]] </noinclude></text>

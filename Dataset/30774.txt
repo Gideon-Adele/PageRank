@@ -1,0 +1,1 @@
+<title>Template:Country data</title><text>#REDIRECT [[Template:Flag data]]  {{R from move}}</text>

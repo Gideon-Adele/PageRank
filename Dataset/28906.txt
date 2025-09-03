@@ -1,0 +1,1 @@
+<title>Template:Lang-hy</title><text><includeonly>{{#invoke:lang|lang_xx_inherit |code=hy }}</includeonly><noinclude>  {{Documentation|Template:Lang-x/doc}} [[Category:Indo-European multilingual support templates|Lang-hy]]  </noinclude></text>

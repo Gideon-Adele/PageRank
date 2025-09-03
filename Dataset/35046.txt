@@ -1,0 +1,1 @@
+<title>Template:Country data Europe</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Europe | flag alias = Flag of Europe.svg | size = {{{size|}}} | name = {{{name|}}} <noinclude> | related1 = European Union </noinclude> }}</text>

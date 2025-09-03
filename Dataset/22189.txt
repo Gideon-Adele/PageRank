@@ -1,0 +1,1 @@
+<title>Template:MNE</title><text>{{flag|Montenegro}}<noinclude> [[Category:Flag templates]] [[Category:Montenegro templates]] </noinclude></text>

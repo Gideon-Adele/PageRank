@@ -1,0 +1,1 @@
+<title>Template:MKD</title><text>{{flag|North Macedonia}}<noinclude> [[Category:Flag templates]] [[Category:North Macedonia templates]] </noinclude></text>

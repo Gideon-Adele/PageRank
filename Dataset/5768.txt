@@ -1,0 +1,1 @@
+<title>MediaWiki:Confirmemail sent</title><text>Confirmation e-mail sent to you with the subject "'''{{MediaWiki:confirmemail subject}}'''". Please follow the instructions in that message.</text>

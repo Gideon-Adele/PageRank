@@ -1,0 +1,1 @@
+<title>Template:Country data Guam</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Guam | flag alias = Flag of Guam.svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} <noinclude> | redir1 = GUM </noinclude> }}</text>

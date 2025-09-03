@@ -1,0 +1,1 @@
+<title>Template:HRV</title><text>{{flag|Croatia}}<noinclude> {{flag template documentation|Croatia|HRV|CRO|CRO}} [[Category:Croatia templates]] </noinclude></text>

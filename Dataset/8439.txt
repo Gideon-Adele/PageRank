@@ -1,0 +1,1 @@
+<title>Category:Possible copyright violations</title><text>{{wikipedia category}} {{admin backlog|1}} {{empty category}} Please do not add pages directly to this category. Use the template {{tlx|copyvio}} and blank the article in question.  [[Category:Wikipedia article cleanup|Copyright]] [[Category:Wikipedia copyright|*]]</text>

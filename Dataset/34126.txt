@@ -1,0 +1,1 @@
+<title>Wikipedia:TEMPLATES</title><text>#REDIRECT [[Wikipedia:Template messages]] {{R from shortcut}}</text>

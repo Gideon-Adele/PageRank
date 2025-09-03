@@ -1,0 +1,1 @@
+<title>Template:MUS</title><text>{{flag|Mauritius}}<noinclude> {{flag template documentation|Mauritius|MUS|MRI|MRI}}  [[Category:Mauritius templates]] </noinclude></text>

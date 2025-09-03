@@ -1,0 +1,1 @@
+<title>Category:Magnoliopsida</title><text>{{Taxobox | color = lightgreen | name = Magnoliopsida | regnum = [[:category:Plants|Plantae]] | divisio = [[:category:Flowering plants|Magnoliophyta]] | classis = '''''Magnoliopsida''''' }} {{catmore|Magnoliopsida}} {| |{{Commonscat|Magnoliopsida}} |{{wikispecies|Magnoliopsida}} |}  [[Category:Flowering plants]]</text>

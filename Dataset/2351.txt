@@ -1,0 +1,1 @@
+<title>Category:Wikipedia</title><text>{{shortcut|CAT:WP}}  === These pages are listed here because they relate to the [[Simple English Wikipedia]] project itself. === *Maintenance *Help pages *Policies and guidelines *Community information & announcements {{Commonscat|Wikipedia}}  [[Category:Contents]]</text>

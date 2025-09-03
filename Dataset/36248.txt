@@ -1,0 +1,1 @@
+<title>Template:Fn</title><text><span class="reference"><sup id="fn_{{{1}}}_back">[[#fn_{{{1}}}|{{{1}}}]]</sup></span><noinclude> </noinclude><noinclude> [[Category:Citation templates]] </noinclude></text>

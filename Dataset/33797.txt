@@ -1,0 +1,1 @@
+<title>Template:Collapsible option/doc</title><text>{{documentation subpage}} <!-- EDIT TEMPLATE DOCUMENTATION BELOW THIS LINE --> A standardised message for transclusion on template pages whose templates include a ''state'' parameter (through which their collapsibility may be managed).  <includeonly> <!--Categories--> [[Category:Wikipedia metatemplates]] </includeonly></text>

@@ -1,0 +1,1 @@
+<title>Amount</title><text>#redirect [[quantity]]</text>

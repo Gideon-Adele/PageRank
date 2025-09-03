@@ -1,0 +1,1 @@
+<title>Vegetables</title><text>#REDIRECT [[Vegetable]] {{R from plural}}</text>

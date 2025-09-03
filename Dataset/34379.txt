@@ -1,0 +1,1 @@
+<title>Template:ANZ</title><text>{{flag|Australasia}}<noinclude> {{flag template documentation|Australasia|ANZ}} [[Category:Australasia|]]  </noinclude></text>

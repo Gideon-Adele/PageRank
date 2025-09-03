@@ -1,0 +1,1 @@
+<title>Template:PAGENAMEU</title><text>{{urlencode:{{PAGENAME}}}}<noinclude> {{pp-template|small=yes}} {{template doc}} </noinclude></text>

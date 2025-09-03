@@ -1,0 +1,1 @@
+<title>Template:Lang-ru</title><text><includeonly>{{#invoke:lang|lang_xx_inherit |code=ru }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Balto-Slavic multilingual support templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:BOL</title><text>{{flag|Bolivia}}<noinclude> {{flag template documentation|Bolivia|BOL|BOL|BOL}} [[Category:Bolivia templates]] </noinclude></text>

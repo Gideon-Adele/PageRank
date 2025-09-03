@@ -1,0 +1,1 @@
+<title>Template:Tcname active</title><text>'''{{{1|bold}}}{{#if:{{{1|}}}|&nbsp;''(active)''}}'''<noinclude> [[Category:Templates using ParserFunctions|{{PAGENAME}}]] </noinclude></text>

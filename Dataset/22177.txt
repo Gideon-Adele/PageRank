@@ -1,0 +1,1 @@
+<title>Template:LBR</title><text>{{flag|Liberia}}<noinclude> [[Category:Flag templates]] [[Category:Liberia templates]] </noinclude></text>

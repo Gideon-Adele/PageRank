@@ -1,0 +1,1 @@
+<title>Template:German politics/party colours/Left</title><text>bgcolor="#aa0000"<noinclude> [[Category:Germany political party colour templates]] </noinclude></text>

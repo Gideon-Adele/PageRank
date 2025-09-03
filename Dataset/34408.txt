@@ -1,0 +1,1 @@
+<title>Template:Chembox SMILES</title><text>| [[Simplified molecular input line entry specification|SMILES]] | <small>{{{value}}}</small> |-<noinclude>  [[Category:Chembox templates]]  </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Machine language</title><text>#redirect [[Machine code]]</text>

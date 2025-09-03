@@ -1,0 +1,1 @@
+<title>MediaWiki:Grouppage-checkuser</title><text>{{ns:project}}:Administrators#CheckUsers</text>

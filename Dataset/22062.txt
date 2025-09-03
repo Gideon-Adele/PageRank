@@ -1,0 +1,1 @@
+<title>Template:ASA</title><text>{{Flag|American Samoa}}<noinclude> {{flag template documentation|American Samoa|ASA||}} [[Category:American Samoa templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Highlight2</title><text>bgcolor="#ffebad"<noinclude> [[Category:Function templates|{{PAGENAME}}]] </noinclude></text>

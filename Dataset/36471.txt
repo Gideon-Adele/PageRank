@@ -1,0 +1,1 @@
+<title>Template:CURRENTMINUTE</title><text>{{<includeonly>safesubst:</includeonly>#time:i}}<noinclude> {{Documentation}} <!-- Add categories to the /doc subpage, not here! --> </noinclude></text>

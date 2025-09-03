@@ -1,0 +1,1 @@
+<title>Category:Plums</title><text>{{Taxobox | color = lightgreen | name = Plums | regnum = [[Plant]]ae | divisio = [[Flowering plant|Magnoliophyta]] | classis = [[Magnoliopsida]] | ordo = [[Rosales]] | familia = [[Rosaceae]] | subfamilia = [[Amygdaloideae]] | genus = ''[[Prunus]]'' | subgenus = '''''Prunus''''' }} {{Catmore|Plum}} {{Commonscat|Plums}}  [[Category:Prunus]]</text>

@@ -1,0 +1,1 @@
+<title>Template:Delete</title><text>#REDIRECT [[Template:QD]]</text>

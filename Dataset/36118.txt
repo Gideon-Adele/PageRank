@@ -1,0 +1,1 @@
+<title>Template:Transl</title><text><includeonly>{{#invoke:lang|transl}}</includeonly><noinclude> {{documentation}} </noinclude></text>

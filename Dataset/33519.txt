@@ -1,0 +1,1 @@
+<title>Template:Cb inner end</title><text><includeonly>|}</includeonly><noinclude> == Using <nowiki>{{cb inner start}}</nowiki> and <nowiki>{{cb inner end}}</nowiki> == For information and discussion about the use of standardized cycling box templates, see [[Wikipedia:WikiProject Cycling/Templates]].  [[Category:Cycling navigational boxes (standardized)| ]]</noinclude></text>

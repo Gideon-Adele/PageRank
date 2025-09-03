@@ -1,0 +1,1 @@
+<title>Mammals</title><text>#REDIRECT [[Mammal]] {{R from plural}}</text>

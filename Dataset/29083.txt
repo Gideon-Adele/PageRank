@@ -1,0 +1,1 @@
+<title>Template:Dmoz</title><text>[https://curlie.org/{{{1}}} {{{2|{{PAGENAME}}}}}] at the [[Open Directory Project]] <!-- You can add links related to this topic to dmoz using "http://curlie.org/cgi-bin/add.cgi?where={{{1}}}" --><!--{{dmoz}}--><noinclude>{{documentation}} </noinclude></text>

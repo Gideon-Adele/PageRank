@@ -1,0 +1,1 @@
+<title>Template:ANT</title><text>{{flag|Netherlands Antilles}}<noinclude> {{flag template documentation|Netherlands Antilles|ANT|AHO|ANT}}  [[Category:Europe templates]] [[Category:North America templates]] [[Category:Netherlands Antilles templates]] </noinclude></text>

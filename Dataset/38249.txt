@@ -1,0 +1,1 @@
+<title>Template:Fb start</title><text><includeonly>{| class="navbox" style="margin: 0.5em auto; width:47em; font-size: 95%;"</includeonly><noinclude> [[Category:Football (soccer) navigational boxes (standardized)| ]]</noinclude></text>

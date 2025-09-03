@@ -1,0 +1,1 @@
+<title>Template:Baseball-reference</title><text>[https://www.baseball-reference.com/{{{id}}}.shtml Baseball-Reference.com] - career statistics and analysis<noinclude> [[Category:Sportsperson external link templates]] [[Category:Baseball templates]] </noinclude></text>

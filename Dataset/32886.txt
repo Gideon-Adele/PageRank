@@ -1,0 +1,1 @@
+<title>Natural numbers</title><text>#REDIRECT [[Natural number]] {{R from plural}}</text>

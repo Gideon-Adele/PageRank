@@ -1,0 +1,1 @@
+<title>Template:FlagiconUCI</title><text>[[Image:Arc en ciel.svg|28px]]<noinclude> [[Category:Flag templates]] [[Category:Image insertion templates]] [[Category:Cycling templates|{{PAGENAME}}]] </noinclude></text>

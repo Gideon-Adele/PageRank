@@ -1,0 +1,1 @@
+<title>Template:Country data Greenland</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Greenland | flag alias = Flag of Greenland.svg | flag alias-Danish= Flag of Denmark.svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} | variant = {{{variant|}}} <noinclude> | var1 = Danish | redir1 = GRL </noinclude> }}</text>

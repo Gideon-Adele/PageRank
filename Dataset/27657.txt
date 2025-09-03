@@ -1,0 +1,1 @@
+<title>Template:Template</title><text>#REDIRECT [[Template:Template link]]</text>

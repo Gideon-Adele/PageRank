@@ -1,0 +1,1 @@
+<title>Template:User am-2</title><text>{{userbox-level | level   = 2 | id      = [[Amharic language|am]] | info    = /  '''[[:Category:User am-2|]]'''  '''[[:Category:User am|]]'''   | nocat   = {{{nocat|}}} | usercategory  = User am | usercategory2 = User am-2 }}<noinclude> [[Category:Language userbox templates|a]] </noinclude></text>

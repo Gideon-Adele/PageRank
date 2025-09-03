@@ -1,0 +1,1 @@
+<title>Template:CHN</title><text>{{flag|China}}<noinclude> {{flag template documentation|China|CHN|CHN|CHN}} [[Category:Asia templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country data EUR</title><text>#redirect [[Template:Country data European Union]]</text>

@@ -1,0 +1,1 @@
+<title>Template:Pirelli</title><text>'''[[Pirelli|<span style="padding:1px 4px; color:#dd0029; background-color:#fee100;">P</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

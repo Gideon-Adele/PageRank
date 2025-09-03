@@ -1,0 +1,1 @@
+<title>Template:Country data Bermuda</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Bermuda | flag alias = Flag of Bermuda.svg | size = {{{size|}}} | name = {{{name|}}} | altlink = {{{altlink|}}} <noinclude> | redir1 = BMU | redir2 = BER </noinclude> }}</text>

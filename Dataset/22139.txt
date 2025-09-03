@@ -1,0 +1,1 @@
+<title>Template:GAM</title><text>{{flag|Gambia}}<noinclude> {{flag template documentation|Gambia|GMB|GAM|GAM}} [[Category:Gambia templates]] </noinclude></text>

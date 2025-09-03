@@ -1,0 +1,1 @@
+<title>Template:YEM</title><text>{{flag|Yemen}}<noinclude> {{flag template documentation|Yemen|YEM|YEM|YEM}}  [[Category:Yemen templates]] </noinclude></text>

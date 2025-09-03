@@ -1,0 +1,1 @@
+<title>Template:USA-geo-stub</title><text>#REDIRECT [[Template:US-geo-stub]] [[Category:Redirected stub templates]]</text>

@@ -1,0 +1,1 @@
+<title>Template:BMU</title><text>{{flag|Bermuda}}<noinclude> {{flag template documentation|Bermuda|BMU|BER|BER}} [[Category:Bermuda templates]] </noinclude></text>

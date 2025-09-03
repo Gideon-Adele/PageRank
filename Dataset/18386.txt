@@ -1,0 +1,1 @@
+<title>Category:Welcome templates</title><text>{{template category}}  [[Category:User notification templates]]</text>

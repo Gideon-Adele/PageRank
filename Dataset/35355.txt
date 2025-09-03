@@ -1,0 +1,1 @@
+<title>Template:Audio-IPA</title><text><includeonly><span class="IPA audiolink nounderlines" style="white-space: nowrap;">[[:Media:{{{1}}}|{{{2}}}]]</span> <span class="metadata audiolinkinfo"><small>([[w:Wikipedia:Media help|help]][[:Image:{{{1}}}|info]])</small></span></includeonly><noinclude> {{Documentation}}  </noinclude></text>

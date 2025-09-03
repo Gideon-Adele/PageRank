@@ -1,0 +1,1 @@
+<title>Category:Mathematical function templates</title><text>{{template category}} <!--Categories--> [[Category:Function templates]] [[Category:Mathematical templates]]  <!--Other languages--></text>

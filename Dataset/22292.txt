@@ -1,0 +1,1 @@
+<title>Template:SLV</title><text>{{flag|El Salvador}}<noinclude> {{flag template documentation|El Salvador|SLV|ESA|SLV}} [[Category:El Salvador templates]] </noinclude></text>

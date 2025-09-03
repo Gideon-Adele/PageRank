@@ -1,0 +1,1 @@
+<title>Template:AGO</title><text>{{flag|Angola}}<noinclude> {{flag template documentation|Angola|AGO|ANG|ANG}} [[Category:Angola templates]] </noinclude></text>

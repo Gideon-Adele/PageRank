@@ -1,0 +1,1 @@
+<title>Template:Foreignchar</title><text>:''The title of this article contains the character [[{{{1}}}]]. Where it is unavailable or not wanted, the name may be written as '''{{{2}}}'''.'' <noinclude> {{documentation}} </noinclude></text>

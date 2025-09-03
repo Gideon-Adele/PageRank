@@ -1,0 +1,1 @@
+<title>Sequential search</title><text>#REDIRECT [[Linear search]]</text>

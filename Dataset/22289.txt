@@ -1,0 +1,1 @@
+<title>Template:SEN</title><text>{{flag|Senegal}}<noinclude> {{flag template documentation|Senegal|SEN|SEN|SEN}} [[Category:Senegal templates]] </noinclude></text>

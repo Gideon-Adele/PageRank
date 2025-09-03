@@ -1,0 +1,1 @@
+<title>Toys</title><text>#redirect [[toy]]</text>

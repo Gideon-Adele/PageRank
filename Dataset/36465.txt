@@ -1,0 +1,1 @@
+<title>Template:CURRENTDATE</title><text>{{{{{|safesubst:}}}CURRENTTIME}}, {{{{{|safesubst:}}}CURRENTDAYNAME}}, {{{{{|safesubst:}}}CURRENTMONTHNAME}} {{{{{|safesubst:}}}CURRENTDAY}}, {{{{{|safesubst:}}}CURRENTYEAR}} ([[UTC]])<noinclude> {{Documentation}} </noinclude></text>

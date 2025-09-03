@@ -1,0 +1,1 @@
+<title>Template:OEIS</title><text>(sequence {{nowrap|[[OEIS:{{{1|{{{id}}}}}}|{{{1|{{{id}}}}}}]]}} in the [[On-Line Encyclopedia of Integer Sequences|OEIS]])<!--  --><noinclude>{{documentation}}</noinclude></text>

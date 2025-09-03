@@ -1,0 +1,1 @@
+<title>Template:IPA</title><text><span title="Representation in the International Phonetic Alphabet (IPA)" class="IPA">{{{1}}}</span><noinclude> {{documentation}} </noinclude></text>

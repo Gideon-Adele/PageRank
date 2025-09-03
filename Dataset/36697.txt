@@ -1,0 +1,1 @@
+<title>Template:BibleBook</title><text>{{{2}}}{{#if:{{{3|}}}|,{{{3}}}}} <small class="noprint">[http://www.bibleserver.com/go.php?lang=en&bible={{{4|NIV}}}&ref={{Bibleserver|{{{1}}}}}{{{2}}}{{#if:{{{3|}}}|,{{{3}}}}} {{{4|NIV}}}]</small><noinclude> {{documentation}} </noinclude></text>

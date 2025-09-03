@@ -1,0 +1,1 @@
+<title>Template:COG</title><text>{{flag|Republic of the Congo}}<noinclude> {{flag template documentation|Republic of the Congo|COG|CGO|CGO}} [[Category:Republic of the Congo templates]] </noinclude></text>

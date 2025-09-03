@@ -1,0 +1,1 @@
+<title>Template:Nts</title><text>#REDIRECT [[Template:Number table sorting]] {{R from template shortcut}}</text>

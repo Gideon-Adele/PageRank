@@ -1,0 +1,1 @@
+<title>Apples</title><text>#REDIRECT [[Apple]] {{R from plural}}</text>

@@ -1,0 +1,1 @@
+<title>Template:CMR</title><text>{{flag|Cameroon}}<noinclude> {{flag template documentation|Cameroon|CMR|CMR|CMR}} [[Category:Cameroon templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Country flagicon2/doc</title><text>{{template doc page}} This template is used internally by [[Template:flagicon]].  It is '''not''' intended to be transcluded directly. <includeonly> [[Category:Flag template system|{{PAGENAME}}]] </includeonly></text>

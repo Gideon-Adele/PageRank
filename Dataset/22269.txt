@@ -1,0 +1,1 @@
+<title>Pictures</title><text>#REDIRECT [[Picture]] {{R from plural}}</text>

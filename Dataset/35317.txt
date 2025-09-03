@@ -1,0 +1,1 @@
+<title>Template:ToDo</title><text>[[File:Crystal Clear filesystem file temporary.png|17px|link=|alt=]]&nbsp;'''{{{1|ToDo}}}'''<noinclude> {{documentation|content= {{Hatnote|You may be looking for the template: {{tlp|To do}}}}  ==See also== {{Done/See also}}  [[Category:Image with comment templates]] }}</noinclude></text>

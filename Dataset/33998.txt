@@ -1,0 +1,1 @@
+<title>Template:Cycling squad start</title><text><includeonly>{| border="0"  |- {{Cycling squad columns}}</includeonly><noinclude> {{Documentation|Template:Cycling squad rider/doc}} [[Category:Cycling templates|{{PAGENAME}}]] </noinclude></text>

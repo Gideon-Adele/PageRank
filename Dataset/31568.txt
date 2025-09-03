@@ -1,0 +1,1 @@
+<title>Template:Nndb name</title><text>[http://www.nndb.com/people/{{{1|{{{id}}}}}}/ {{{2|{{{name|{{PAGENAME}}}}}}}}] at the [[NNDB|Notable Names Database]]<noinclude> {{documentation}} </noinclude></text>

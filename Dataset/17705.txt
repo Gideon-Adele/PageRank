@@ -1,0 +1,1 @@
+<title>Pascal triangle</title><text>#REDIRECT [[Pascal's Triangle]]</text>

@@ -1,0 +1,1 @@
+<title>Template:CAF</title><text>{{flag|Central African Republic}}<noinclude> {{flag template documentation|Central African Republic|CAF|CAF|CTA}} [[Category:Central African Republic templates]] </noinclude></text>

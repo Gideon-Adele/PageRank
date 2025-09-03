@@ -1,0 +1,1 @@
+<title>Wikipedia:Admins</title><text>#redirect [[Wikipedia:Administrators]]</text>

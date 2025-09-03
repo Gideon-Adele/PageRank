@@ -1,0 +1,1 @@
+<title>Template:Very Good</title><text>{{Top icon | imagename    = cscr-featured.svg | wikilink     = Wikipedia:Very good articles | description  = This is a very good article. Click here for more information. | id           = featured-star | maincat      = [[Category:Very good articles]] }}<noinclude>{{Documentation}}</noinclude></text>

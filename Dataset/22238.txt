@@ -1,0 +1,1 @@
+<title>Template:POL</title><text>{{flag|Poland}}<noinclude> {{flag template documentation|Poland|POL|POL|POL}} [[Category:Poland templates]] </noinclude></text>

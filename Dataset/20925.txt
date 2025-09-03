@@ -1,0 +1,1 @@
+<title>Template:Rfd</title><text>#REDIRECT [[Template:RfD]]</text>

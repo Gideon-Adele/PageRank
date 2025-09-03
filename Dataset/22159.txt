@@ -1,0 +1,1 @@
+<title>Template:JAM</title><text>{{flag|Jamaica}}<noinclude> {{flag template documentation|Jamaica|JAM|JAM|JAM}} [[Category:Jamaica templates]] </noinclude></text>

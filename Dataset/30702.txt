@@ -1,0 +1,1 @@
+<title>Category:Wikipedia templates by style</title><text>{{template category}} {{parent category}}  [[Category:Wikipedia template management|style]]</text>

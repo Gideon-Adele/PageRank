@@ -1,0 +1,1 @@
+<title>Temples</title><text>#redirect [[temple]]</text>

@@ -1,0 +1,1 @@
+<title>Template:MetaSidebar</title><text>{| class="toccolours" style="float: {{{3}}}; margin:0 1em 0.5em 1em; clear:{{{3}}}; width: {{{1}}};" | style="background:{{{2}}}; padding: 3px 5px 3px 5px; font-size: larger;" | '''{{{4}}}''' |- | style="font-size: 100% !important; padding: 0 5px 0 5px;" | {{{5}}} |}<noinclude> [[Category:Wikipedia metatemplates]] </noinclude></text>

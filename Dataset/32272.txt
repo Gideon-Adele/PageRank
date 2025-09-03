@@ -1,0 +1,1 @@
+<title>Template:Sockpuppet category</title><text>This category is for user accounts that have been identified as [[Wikipedia:Sock puppetry|sockpuppets]] of [[User:{{{1}}}|{{{1}}}]]. <includeonly>[[Category:Sockpuppets|{{{1}}}]]</includeonly><noinclude>  [[Category:Sockpuppet templates|Sockpuppet cat]] </noinclude></text>

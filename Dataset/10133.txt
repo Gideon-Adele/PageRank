@@ -1,0 +1,1 @@
+<title>Openbsd</title><text>#redirect [[OpenBSD]]</text>

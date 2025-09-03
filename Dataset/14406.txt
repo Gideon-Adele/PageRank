@@ -1,0 +1,1 @@
+<title>Template:User af-4</title><text>{{userbox-level | level   = 4 | id      = [[Afrikaans|af]] | info    = Hierdie gebruiker praat '''[[:Category:User af|Afrikaans]]''' op '''[[:Category:User af-4|moedertaalvlak]]'''. | nocat   = {{{nocat|}}} | usercategory  = User af | usercategory2 = User af-4 }}<noinclude> [[Category:Language userbox templates|a]] </noinclude></text>

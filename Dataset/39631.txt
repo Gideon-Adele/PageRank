@@ -1,0 +1,1 @@
+<title>Charon (web browser)</title><text>[[Image:Charon browser.png|thumb|250px|Charon]] '''Charon''' is a [[web browser]] for the [[Inferno (operating system)|Inferno]] [[operating system]].  {{Tech-stub}}  [[Category:Web browsers]]</text>

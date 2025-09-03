@@ -1,0 +1,1 @@
+<title>Template:Langname</title><text>#REDIRECT[[Template:ISO 639 name]]</text>

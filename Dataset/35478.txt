@@ -1,0 +1,1 @@
+<title>Template:Precision/tz/1/doc</title><text>{{documentation subpage}} {{tl|precision/tz/1}} is a subroutine used by {{lt|precision/tz}}, due to lack of support for local variables.</text>

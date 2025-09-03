@@ -1,0 +1,1 @@
+<title>Caching</title><text>#REDIRECT [[Cache (computing)]]</text>

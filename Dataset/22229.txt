@@ -1,0 +1,1 @@
+<title>Template:NIR</title><text>{{flag|Northern Ireland}}<noinclude> [[Category:Flag templates]] [[Category:Northern Ireland templates]] </noinclude></text>

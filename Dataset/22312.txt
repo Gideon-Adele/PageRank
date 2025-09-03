@@ -1,0 +1,1 @@
+<title>Template:SAU</title><text>{{flag|Saudi Arabia}}<noinclude> {{flag template documentation|Saudi Arabia|SAU|KSA|KSA}}  [[Category:Saudi Arabia templates]] </noinclude></text>

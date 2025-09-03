@@ -1,0 +1,1 @@
+<title>Template:Kumho</title><text>'''[[Kumho Tires|<span style="padding:1px 4px; color:#FF0000; background-color:#EEEEEE;">K</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

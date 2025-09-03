@@ -1,0 +1,1 @@
+<title>Template:Country data Kansas</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Kansas | flag alias = Flag of Kansas.svg | flag alias-1927 = Flag of Kansas (1927-1961).svg | size = {{{size|}}} | name = {{{name|}}} | variant = {{{variant|}}} | altlink = {{{altlink|}}} <noinclude> | var1 = 1927 </noinclude> }}</text>

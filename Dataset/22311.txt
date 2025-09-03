@@ -1,0 +1,1 @@
+<title>Template:TWN</title><text>{{flag|Taiwan}}<noinclude> {{flag template documentation|Taiwan|TWN||}} [[Category:Taiwan templates]] </noinclude></text>

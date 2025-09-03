@@ -1,0 +1,1 @@
+<title>Complementary angles</title><text>'''Complementary angles''' are two angles that when their [[measurement]]s are [[addition|added]] together is equal to 90 [[degree (geometry)|degrees]].  {{Math-stub}}  [[Category:Angles]]</text>

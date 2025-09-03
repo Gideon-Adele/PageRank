@@ -1,0 +1,1 @@
+<title>Indoors</title><text>#redirect [[position]]</text>

@@ -1,0 +1,1 @@
+<title>Template:HAI</title><text>#redirect [[Template:HTI]]</text>

@@ -1,0 +1,1 @@
+<title>Category:Gastropods</title><text>{{Taxobox | color = rgb(220,220,183) | name = Gastropods | regnum = [[:Category:Animals|Animal]]ia | phylum = [[:Category:Molluscs|Mollusca]] | classis = '''''Gastropoda''''' }}{{catmore|Gastropoda}}  {{Commonscat|Gastropoda}}  [[Category:Molluscs]]</text>

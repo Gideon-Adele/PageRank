@@ -1,0 +1,1 @@
+<title>Template:MWI</title><text>{{flag|Malawi}}<noinclude> {{flag template documentation|Malawi|MWI|MAW|MWI}} [[Category:Malawi templates]] </noinclude></text>

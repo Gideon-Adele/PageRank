@@ -1,0 +1,1 @@
+<title>Template:ROC</title><text>{{flag|Republic of China}}<noinclude> [[Category:Flag templates]] [[Category:Asia templates]] </noinclude></text>

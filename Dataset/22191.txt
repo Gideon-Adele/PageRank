@@ -1,0 +1,1 @@
+<title>Template:MOZ</title><text>{{flag|Mozambique}}<noinclude> [[Category:Flag templates]] [[Category:Mozambique templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Footballers</title><text>#redirect [[footballer]]</text>

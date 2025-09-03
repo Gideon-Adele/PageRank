@@ -1,0 +1,1 @@
+<title>Template:Chembox header</title><text>align="center" cellspacing="3" style="border: 1px solid #C0C090; background-color: #F8EABA; margin-bottom: 3px;" colspan="2"<noinclude>  [[Category:Chembox templates]]  </noinclude></text>

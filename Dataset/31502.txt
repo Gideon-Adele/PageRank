@@ -1,0 +1,1 @@
+<title>Template:SpecialCharsNote</title><text>{{dablink|'''Note:''' This article contains [[:en:Help:Special characters|special characters]].}}<noinclude> [[Category:Multilingual support templates|{{PAGENAME}}]] </noinclude></text>

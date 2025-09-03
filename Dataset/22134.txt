@@ -1,0 +1,1 @@
+<title>Template:ETH</title><text>{{flag|Ethiopia}}<noinclude> {{flag template documentation|Ethiopia|ETH|ETH|ETH}} [[Category:Ethiopia templates]] </noinclude></text>

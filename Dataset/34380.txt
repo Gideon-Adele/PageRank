@@ -1,0 +1,1 @@
+<title>Template:BOH</title><text>{{flag|Bohemia}}<noinclude> {{flag template documentation|Bohemia||BOH|}} [[Category:Bohemia|]] [[Category:Czech Republic templates]] </noinclude></text>

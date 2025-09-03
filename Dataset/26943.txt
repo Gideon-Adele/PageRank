@@ -1,0 +1,1 @@
+<title>Template:IUCN2006</title><text>{{{assessors}}} ({{{year}}}). [http://www.iucnredlist.org/search/details.php/{{{id}}}/all ''{{{title}}}'']. ''2006 [[IUCN Red List|IUCN Red List of Threatened Species]]''. [[World Conservation Union|IUCN]] 2006. Retrieved on {{{downloaded}}}.<noinclude> {{documentation}} </noinclude></text>

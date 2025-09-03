@@ -1,0 +1,1 @@
+<title>Template:Fnb</title><text><noinclude></noinclude><cite id="fn_{{{1}}}">[[#fn_{{{1}}}_back|Note {{{1}}}]]: </cite><noinclude> [[Category:Citation templates]] </noinclude></text>

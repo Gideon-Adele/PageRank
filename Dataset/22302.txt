@@ -1,0 +1,1 @@
+<title>Template:SWE</title><text>{{flag|Sweden}}<noinclude> {{flag template documentation|Sweden|SWE|SWE|SWE}}  [[Category:Sweden templates]] </noinclude></text>

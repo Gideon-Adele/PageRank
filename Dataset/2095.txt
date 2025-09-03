@@ -1,0 +1,1 @@
+<title>Template:Numbers (integers)</title><text><div style="text-align: center"> [[List of numbers]] -- [[Integer]]s (whole numbers) </div>  <noinclude> [[Category:Mathematics navigational boxes]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Ordinal</title><text>{{SAFESUBST:<noinclude />#invoke:Ordinal|ordinal}}<noinclude> {{documentation}} </noinclude></text>

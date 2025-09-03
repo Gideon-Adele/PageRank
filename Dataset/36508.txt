@@ -1,0 +1,1 @@
+<title>NetBackup</title><text>{{Orphan|date=May 2009}}  [[Veritas Software|Veritas]]' '''NetBackup''' is a [[Information|data]] [[backup]] [[software]] for [[Microsoft Windows|Windows]] and [[Linux]].  {{tech-stub}}  [[Category:Software]]</text>

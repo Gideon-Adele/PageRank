@@ -1,0 +1,1 @@
+<title>Template:Purge</title><text>{{#invoke:Purge|main}}<noinclude> {{documentation}} </noinclude></text>

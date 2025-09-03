@@ -1,0 +1,1 @@
+<title>Template:Lang-wen</title><text><includeonly>{{#invoke:lang|lang_xx_italic |code=wen }}</includeonly><noinclude> {{Documentation|Template:Lang-x/doc}} [[Category:Balto-Slavic multilingual support templates]] </noinclude></text>

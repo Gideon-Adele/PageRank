@@ -1,0 +1,1 @@
+<title>Template:User an</title><text>{{userbox-level | level   =  | id      = [[Aragonese language|an]] | info    = Iste usuario ye un fabln  '''[[:Category:User an|natibo]]''' d''''[[:Category:User an|aragons]]'''. | nocat   = {{{nocat|}}} | usercategory  = User an | usercategory2 = User an-N }}<noinclude> [[Category:Language userbox templates|a]] </noinclude></text>

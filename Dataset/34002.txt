@@ -1,0 +1,1 @@
+<title>Template:Cycling squad end</title><text><includeonly>|} |}</includeonly><noinclude> {{Documentation|Template:Cycling squad rider/doc}} [[Category:Cycling templates|{{PAGENAME}}]] </noinclude></text>

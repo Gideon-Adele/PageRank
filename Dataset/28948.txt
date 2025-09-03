@@ -1,0 +1,1 @@
+<title>Template:ARM</title><text>{{flag|Armenia}}<noinclude> {{flag template documentation|Armenia|ARM|ARM|ARM}} [[Category:Armenia templates]] </noinclude></text>

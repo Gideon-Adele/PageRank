@@ -1,0 +1,1 @@
+<title>Category:User templates</title><text>{{template category}} {{Commonscat|User namespace templates}}  [[Category:Wikipedia templates by namespace]]</text>

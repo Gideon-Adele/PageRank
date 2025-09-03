@@ -1,0 +1,1 @@
+<title>Template:Fraction</title><text><sup>{{{1}}}</sup>{{Unicode|&#8260;}}<sub>{{{2}}}</sub><noinclude> {{documentation}} <!-- Add cats and interwikis to the /doc subpage, not here! --> </noinclude></text>

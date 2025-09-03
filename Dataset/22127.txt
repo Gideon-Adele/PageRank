@@ -1,0 +1,1 @@
+<title>Template:DNK</title><text>{{flag|Denmark}}<noinclude> {{flag template documentation|Denmark|DNK|DEN|DEN}} [[Category:Denmark templates]] </noinclude></text>

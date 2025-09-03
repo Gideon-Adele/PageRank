@@ -1,0 +1,1 @@
+<title>Template:ZAF</title><text>{{flag|South Africa}}<noinclude> {{flag template documentation|South Africa|ZAF|RSA|RSA}}  [[Category:South Africa templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Category:Arachnids</title><text>{{Taxobox | color = rgb(220,220,183) | name = Arachnids | regnum = [[:category:Animals|Animalia]] | phylum = [[:Category:Arthropods|Arthropoda]] | subphylum = [[:Category|Chelicerata]] | classis = '''Arachnida''' }} {{catmore|Arachnid}} {{Commonscat|Arachnida}}  [[Category:Chelicerata]]</text>

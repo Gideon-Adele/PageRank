@@ -1,0 +1,1 @@
+<title>Template:Country data Lower Saxony</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Lower Saxony | flag alias = Flag of Lower Saxony.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

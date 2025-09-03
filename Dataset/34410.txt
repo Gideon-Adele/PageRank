@@ -1,0 +1,1 @@
+<title>Template:Chembox Formula</title><text>| [[Chemical formula|Molecular formula]] | {{{value}}} |-<noinclude>  [[Category:Chembox templates]] </noinclude></text>

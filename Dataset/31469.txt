@@ -1,0 +1,1 @@
+<title>Template:Lang-fa</title><text><includeonly>{{#invoke:lang|lang_xx_inherit |code=fa |rtl=yes }}</includeonly><noinclude> {{Documentation}} </noinclude></text>

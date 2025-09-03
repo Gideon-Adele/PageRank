@@ -1,0 +1,1 @@
+<title>Template:Block2</title><text>#REDIRECT [[Template:Uw-block1]]</text>

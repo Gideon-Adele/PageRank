@@ -1,0 +1,1 @@
+<title>Template:Pvgood</title><text>{{Top icon | imagename    = Utvald kandidat.svg | wikilink     = Wikipedia:Proposed very good articles | description  = This is currently a proposed very good article. | id           = pvgood-star | maincat      = [[Category:Proposed very good articles]] }}<noinclude> {{documentation}} </noinclude></text>

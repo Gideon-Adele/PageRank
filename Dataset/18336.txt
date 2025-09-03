@@ -1,0 +1,1 @@
+<title>Template:NYSE</title><text>#redirect[[Template:New York Stock Exchange]]</text>

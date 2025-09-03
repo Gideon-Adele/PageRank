@@ -1,0 +1,1 @@
+<title>Template:Spoken article</title><text><div id="section_SpokenWikipedia" class="infobox sisterproject noprint"> <div style="text-align: center">'''Listen to this article &middot; [[:Image:{{{1}}}|(info)]]'''<br>[[File:{{{1}}}]]</div> {{Spoken Wikipedia boilerplate|{{{2}}}|{{{1}}} }}</div><noinclude>{{documentation}}</noinclude></text>

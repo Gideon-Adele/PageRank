@@ -1,0 +1,1 @@
+<title>Template:Country data Kentucky</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Kentucky | flag alias = Flag of Kentucky.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

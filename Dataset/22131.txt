@@ -1,0 +1,1 @@
+<title>Template:EGY</title><text>{{flag|Egypt}}<noinclude> {{flag template documentation|Egypt|EGY|EGY|EGY}} [[Category:Egypt templates]] </noinclude></text>

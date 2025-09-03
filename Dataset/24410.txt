@@ -1,0 +1,1 @@
+<title>Category:Cephalopods</title><text>{{Taxobox | color = rgb(220,220,183) | name = Cephalopods | regnum = [[:Category:Animals|Animalia]] | phylum = [[:Category:Molluscs|Mollusca]] | classis = '''Cephalopoda''' }} {{catmore|Cephalopod}} {{Commonscat|Cephalopoda}}  [[Category:Molluscs]]</text>

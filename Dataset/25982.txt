@@ -1,0 +1,1 @@
+<title>Digital thermometer</title><text>#redirect [[thermometer]]</text>

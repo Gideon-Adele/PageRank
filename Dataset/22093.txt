@@ -1,0 +1,1 @@
+<title>Template:CZE</title><text>{{flag|Czech Republic}}<noinclude> {{flag template documentation|Czech Republic|CZE|CZE|CZE}} [[Category:Czech Republic templates]] </noinclude></text>

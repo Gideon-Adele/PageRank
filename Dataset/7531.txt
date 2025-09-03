@@ -1,0 +1,1 @@
+<title>Connect 4</title><text>#REDIRECT [[Connect Four]]</text>

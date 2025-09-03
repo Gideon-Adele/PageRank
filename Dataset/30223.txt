@@ -1,0 +1,1 @@
+<title>Template:Citation</title><text><includeonly>{{#invoke:citation/CS1|citation |CitationClass=citation }}</includeonly><noinclude> {{Documentation}} </noinclude></text>

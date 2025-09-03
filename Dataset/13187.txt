@@ -1,0 +1,1 @@
+<title>Category:Disambiguation and redirection templates</title><text>{{template category}} :''The main articles for this category are: [[Wikipedia:Disambiguation]] and [[Wikipedia:Redirect]]''  {{Commonscat|Disambiguation and redirection templates}}  <!--Categories--> [[Category:Wikipedia templates]] [[Category:Redirects|]] [[Category:Disambiguation|]]</text>

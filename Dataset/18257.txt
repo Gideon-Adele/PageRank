@@ -1,0 +1,1 @@
+<title>Category:TOC templates</title><text>{{template category}} These templates allow you to create different styles of TOCs (Table of Contents).  [[Category:Wikipedia formatting templates]]</text>

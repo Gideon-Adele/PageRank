@@ -1,0 +1,1 @@
+<title>Template:Bibleverse</title><text>[http://tools.wmflabs.org/bibleversefinder/?book={{{1|}}}%20{{{2}}}&verse={{{3}}}&src={{{4|!}}} {{#if:{{{1|}}}|{{{1}}}&nbsp;}}{{{2}}} {{{3}}}]<noinclude> {{Documentation}} </noinclude></text>

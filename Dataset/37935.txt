@@ -1,0 +1,1 @@
+<title>Template:Country data Mississippi</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = Mississippi | flag alias = Flag placeholder.svg | size = {{{size|}}} | name = {{{name|}}} }}</text>

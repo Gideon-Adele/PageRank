@@ -1,0 +1,1 @@
+<title>MediaWiki:Perfcachedts</title><text>NOTE: The information on this page was last updated at $1.</text>

@@ -1,0 +1,1 @@
+<title>Wikipedia:Bot</title><text>#redirect [[Wikipedia:Bots]]</text>

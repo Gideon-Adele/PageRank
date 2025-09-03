@@ -1,0 +1,1 @@
+<title>Template:Interwiki redirect</title><text>#redirect [[Template:Soft redirect]]</text>

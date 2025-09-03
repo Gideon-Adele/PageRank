@@ -1,0 +1,1 @@
+<title>Template:UNO</title><text>{{flag|United Nations}}<noinclude> [[Category:Flag templates]] [[Category:United Nations templates]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>MediaWiki:Sitesupport-url</title><text>//donate.wikimedia.org/wiki/Special:FundraiserRedirector?utm_source=donate&utm_medium=sidebar&utm_campaign=C13_simple.wikipedia.org&uselang=en</text>

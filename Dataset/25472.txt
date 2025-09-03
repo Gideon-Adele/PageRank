@@ -1,0 +1,1 @@
+<title>MediaWiki:Userstatstext</title><text>There {{PLURAL:$1|is '''1''' registered user|are '''$1''' registered users}}.  '''$2''' (or '''$4%''') of them {{PLURAL:$2|is an|are}} [[Wikipedia:Administrators and Bureaucrats|administrator]]{{PLURAL:$2||s}}.</text>

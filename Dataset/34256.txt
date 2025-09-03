@@ -1,0 +1,1 @@
+<title>Template:YUG</title><text>{{flag|Yugoslavia}}<noinclude> {{flag template documentation|Yugoslavia|YUG|YUG|YUG}} [[Category:Yugoslavia templates]] </noinclude></text>

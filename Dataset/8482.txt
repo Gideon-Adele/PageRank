@@ -1,0 +1,1 @@
+<title>MediaWiki:Watchdetails</title><text>You have {{PLURAL:$1|$1 page|$1 pages}} on your watchlist (not counting talk pages).  Click [[Special:Watchlist/edit|'''here''']] to see or change the complete list.</text>

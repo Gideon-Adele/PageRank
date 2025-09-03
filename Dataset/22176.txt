@@ -1,0 +1,1 @@
+<title>Template:LBN</title><text>{{flag|Lebanon}}<noinclude> [[Category:Flag templates|{{PAGENAME}}]] [[Category:Lebanon templates]] </noinclude></text>

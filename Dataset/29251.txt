@@ -1,0 +1,1 @@
+<title>Template:Harvard citation no brackets</title><text><includeonly>{{#invoke:Footnotes|harvard_citation}}</includeonly><noinclude> {{documentation}} </noinclude></text>

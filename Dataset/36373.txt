@@ -1,0 +1,1 @@
+<title>Template:Mp</title><text>{{nowrap|{{{1}}}<sub>{{{2}}}</sub>}}<noinclude> [[Category:Minor planets templates]] </noinclude></text>

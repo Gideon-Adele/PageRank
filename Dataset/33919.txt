@@ -1,0 +1,1 @@
+<title>Template:Death date and age/doc</title><text>{{documentation subpage}} <!--EDIT THE DOCUMENTATION PAGE BELOW THIS COMMENT.--> {{Birth, death and age templates}}  <includeonly> <!--PUT CATEGORIES BELOW THIS COMMENT.--> [[Category:Date mathematics templates]] </includeonly></text>

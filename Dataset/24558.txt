@@ -1,0 +1,1 @@
+<title>Template:Mathworld</title><text>{{{author|Eric W. Weisstein}}}, ''[http://mathworld.wolfram.com/{{{urlname}}}.html {{{title}}}]'' at [[MathWorld]].<noinclude> {{documentation}} </noinclude></text>

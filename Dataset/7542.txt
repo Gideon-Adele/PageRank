@@ -1,0 +1,1 @@
+<title>Celsius temperature</title><text>#REDIRECT [[Celsius]]</text>

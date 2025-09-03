@@ -1,0 +1,1 @@
+<title>Template:Col-begin-small</title><text><includeonly>{| cellspacing="0" cellpadding="0" class="{{{class|}}}" style="font-size:90%; background:{{{bgColor|transparent}}}; width:{{{width|100%}}}; |- "</includeonly><noinclude>{{doc}}</noinclude></text>

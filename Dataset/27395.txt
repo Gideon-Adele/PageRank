@@ -1,0 +1,1 @@
+<title>Template:Template doc</title><text>#REDIRECT [[Template:Documentation]]  {{Redirect category shell| {{R from merge}} {{R convenience}} }}  [[Category:Template documentation]] [[Category:Wikipedia formatting and function templates]]</text>

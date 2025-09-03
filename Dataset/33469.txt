@@ -1,0 +1,1 @@
+<title>Template:Palmares start</title><text><includeonly><div style="font-size:90%; column-count:{{{1|2}}}; -moz-column-count:{{{1|2}}}; -webkit-column-count:{{{1|2}}};"></includeonly> <noinclude>{{template doc}}</noinclude></text>

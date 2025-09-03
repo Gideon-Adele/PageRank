@@ -1,0 +1,1 @@
+<title>Template:Template doc page</title><text>#REDIRECT [[Template:Documentation subpage]]</text>

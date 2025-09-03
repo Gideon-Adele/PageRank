@@ -1,0 +1,1 @@
+<title>Template:Softredirect</title><text>#REDIRECT [[Template:Soft redirect]]</text>

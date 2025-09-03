@@ -1,0 +1,1 @@
+<title>Days</title><text>#REDIRECT [[Day]] {{R from plural}}</text>

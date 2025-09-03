@@ -1,0 +1,1 @@
+<title>Template:1913CE</title><text>{{ws|{{#if:{{{1|}}}|"[[s:Catholic Encyclopedia (1913)/{{{1|}}}|{{{1|}}}]]" in the 1913 ''Catholic Encyclopedia''|[[s:Catholic Encyclopedia (1913)|1913 ''Catholic Encyclopedia'']]}}}}<noinclude> <pre> {{1913CE}} {{1913CE|article}} </pre> [[Category:Wikisource link templates|1913CE]]  </noinclude></text>

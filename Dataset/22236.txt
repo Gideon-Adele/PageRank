@@ -1,0 +1,1 @@
+<title>Template:PER</title><text>{{flag|Peru}}<noinclude> {{flag template documentation|Peru|PER|PER|PER}} [[Category:Peru templates]] </noinclude></text>

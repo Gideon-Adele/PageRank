@@ -1,0 +1,1 @@
+<title>Template:User af</title><text>{{userbox-level | level   =  | id      = [[Afrikaans|af]] | info    = Hierdie gebruiker se '''[[:Category:User af-N|moedertaal]]''' is '''[[:Category:User af|Afrikaans]]'''. | nocat   = {{{nocat|}}} | usercategory  = User af | usercategory2 = User af-N }}<noinclude> [[Category:Language userbox templates|a]] </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Fight</title><text>#redirect [[combat]]</text>

@@ -1,0 +1,1 @@
+<title>Template:Country data South Carolina</title><text>{{ {{{1<noinclude>|country showdata</noinclude>}}} | alias = South Carolina | flag alias = Flag of South Carolina.svg | flag alias-naval = Ensign of the South Carolina Navy.svg | size = {{{size|}}} | name = {{{name|}}} | variant = {{{variant|}}} }}</text>

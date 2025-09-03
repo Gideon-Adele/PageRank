@@ -1,0 +1,1 @@
+<title>Category:Colors</title><text>{{colors}} {{Commonscat|Colors}}  If the article is not about the color (article needs to have [[Template:Colorswatch]] on top right corner to be here), it should be categorized at [[:Category:Color]].  [[Category:Color]] [[Category:Everyday life]] [[Category:Light]]</text>

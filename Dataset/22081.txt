@@ -1,0 +1,1 @@
+<title>Template:TCD</title><text>{{flag|Chad}}<noinclude> {{flag template documentation|Chad|TCD|CHA|CHA}} [[Category:Chad templates]] </noinclude></text>

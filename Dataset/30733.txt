@@ -1,0 +1,1 @@
+<title>Template:Archive box</title><text>#REDIRECT [[Template:Archives]] {{rcat shell|1= {{r from merge}} }}</text>

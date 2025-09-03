@@ -1,0 +1,1 @@
+<title>Template:HUN</title><text>{{flag|Hungary}}<noinclude> {{flag template documentation|Hungary|HUN|HUN|HUN}} [[Category:Hungary templates]] </noinclude></text>

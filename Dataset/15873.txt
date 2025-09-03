@@ -1,0 +1,1 @@
+<title>Campsite</title><text>#redirect [[Camping]]</text>

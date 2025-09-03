@@ -1,0 +1,1 @@
+<title>Men</title><text>#redirect [[man]]</text>

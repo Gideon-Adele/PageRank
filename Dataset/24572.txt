@@ -1,0 +1,1 @@
+<title>Template:Colorswatch</title><text><includeonly>{{#if:{{{2|}}}|{{colourswatch/2|colour=color|colourname={{{1}}}|hexcode=#{{{2}}}}}|{{colourswatch/2|colour=color|colourname={{{1}}}|hexcode={{{1}}}}}}}</includeonly><noinclude>{{colourswatch/1|US=yes}}</noinclude></text>

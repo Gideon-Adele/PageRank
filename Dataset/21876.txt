@@ -1,0 +1,1 @@
+<title>Template:Tnavbar</title><text>#redirect [[template:navbar]]</text>

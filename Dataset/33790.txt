@@ -1,0 +1,1 @@
+<title>Category:Templates with categories</title><text>{{template category}} The templates in this category add categories to the pages that use them.  [[Category:Wikipedia templates]]</text>

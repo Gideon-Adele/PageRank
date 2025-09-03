@@ -1,0 +1,1 @@
+<title>Category:Moraceae</title><text>{{Taxobox | color = lightgreen | name = Mulberry | regnum = [[Plant]]ae | phylum = [[flowering plant|Magnoliophyta]] | classis = [[Magnoliopsida]] | ordo = [[Rosales]] | familia = '''''Moraceae''''' }} This category is for [[plant]]s of the [[family (biology)|family]] ''Moraceae''. {{Commonscat|Moraceae}}  [[Category:Rosales]]</text>

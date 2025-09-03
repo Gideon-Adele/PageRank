@@ -1,0 +1,1 @@
+<title>Category:Sister project templates</title><text>{{template category}} [[Category:Interwiki link templates]]</text>

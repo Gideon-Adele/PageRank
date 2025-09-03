@@ -1,0 +1,1 @@
+<title>MediaWiki:Sidebar</title><text>*SEARCH * navigation ** mainpage|mainpage-description ** portal-url|portal ** Wikipedia:Simple talk|Simple talk ** recentchanges-url|recentchanges ** randompage-url|randompage ** helppage|help ** contact-url|contactpage ** sitesupport-url|sitesupport ** Wikipedia:About|aboutsite</text>

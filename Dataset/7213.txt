@@ -1,0 +1,1 @@
+<title>Template:Ref</title><text><span class="reference"><sup id="ref_{{{1}}}" class="plainlinks">[{{SERVER}}{{localurl:{{NAMESPACE}}:{{PAGENAME}}}}#endnote_{{{1}}} {{{2|}}}]</sup></span><noinclude> {{documentation}} </noinclude></text>

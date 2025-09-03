@@ -1,0 +1,1 @@
+<title>Template:Esoteric</title><text>#REDIRECT [[Template:Complicated template]]</text>

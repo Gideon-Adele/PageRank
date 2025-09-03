@@ -1,0 +1,1 @@
+<title>MediaWiki:Gadget-removeAccessKeys</title><text>[[:en:Wikipedia:Tools/Disable access keys|Disable access keys]]</text>

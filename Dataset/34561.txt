@@ -1,0 +1,1 @@
+<title>Template:Voice Chasers bio</title><text>[http://voicechasers.com/database/showactor.php?actorid={{{1|{{{id}}}}}} {{{2|{{{name|{{PAGENAME}}}}}}}}] at the [http://www.VoiceChasers.com Voice Chasers Database]<noinclude>  [[Category:People and person external link templates|{{PAGENAME}}]] [[Category:Voice actors|]]  </noinclude></text>

@@ -1,0 +1,1 @@
+<title>Template:Yokohama</title><text>'''[[Yokohama Rubber Company|<span style="padding:1px 4px; color:#EE0000; background-color:#000000;">Y</span>]]''' <noinclude>[[Category:Tire manufacturer templates|{{PAGENAME}}]] </noinclude></text>

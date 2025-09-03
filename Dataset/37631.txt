@@ -1,0 +1,1 @@
+<title>Template:Documentation, template</title><text>#REDIRECT [[Template:Documentation]]  {{Redirect category shell|{{R from merge}}{{R for convenience}}}}</text>

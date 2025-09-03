@@ -1,0 +1,1 @@
+<title>Template:Handbook of Texas</title><text>[http://www.tshaonline.org/handbook/online/articles/{{{id}}} {{{name}}}] from the ''[[Handbook of Texas]] Online''<noinclude> [[Category:External link templates|{{PAGENAME}}]] [[Category:Texas templates]] </noinclude></text>

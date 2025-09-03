@@ -1,0 +1,1 @@
+<title>Far</title><text>#redirect [[position]]</text>

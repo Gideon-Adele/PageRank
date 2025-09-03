@@ -1,0 +1,1 @@
+<title>HTTP</title><text>#REDIRECT [[Hypertext Transfer Protocol]] {{R from acronym}}</text>
